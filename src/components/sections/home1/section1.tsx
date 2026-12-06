@@ -3,29 +3,54 @@ import Link from "@/components/common/Link"
 const styles = `
 .hero1-section-area { position: relative; overflow: hidden; }
 .hero1-section-area .bg1 { position: absolute; inset: 0; z-index: 0; }
-.hero1-section-area .bg1 .header-bg1 {
-	width: 100%;
-	height: 100%;
-	object-fit: cover;
-	object-position: center;
-	display: block;
-}
+.hero1-section-area .bg1 .header-bg1 { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
 .hero1-section-area .container { position: relative; z-index: 1; }
 
-@media (min-width: 1400px) {
-	.hero1-section-area { min-height: 820px; }
-}
+/* Large screens (1700px+) */
 @media (min-width: 1700px) {
 	.hero1-section-area { min-height: 940px; }
+	.hero1-section-area .container { max-width: 1560px; }
+	.hero1-section-area .hero1-header h1 { font-size: 72px !important; line-height: 1.3 !important; }
+	.hero1-section-area .hero1-header p { font-size: 20px !important; line-height: 1.7 !important; }
+	.hero1-section-area .vl-btn1,
+	.hero1-section-area .vl-btn2 { font-size: 18px !important; padding: 18px 32px !important; }
+	.hero1-section-area .images-content-area { padding: 28px 32px !important; }
+	.hero1-section-area .images-content-area h3 { font-size: 36px !important; }
+	.hero1-section-area .images-content-area p,
+	.hero1-section-area .images-content-area a { font-size: 18px !important; }
+	.hero1-section-area .images-content-area p { line-height: 1.7 !important; }
 }
+
+/* Extra large (2000px+) */
 @media (min-width: 2000px) {
 	.hero1-section-area { min-height: 1080px; }
+	.hero1-section-area .container { max-width: 1840px; }
+	.hero1-section-area .hero1-header h1 { font-size: 88px !important; line-height: 1.3 !important; }
+	.hero1-section-area .hero1-header p { font-size: 24px !important; line-height: 1.7 !important; }
+	.hero1-section-area .vl-btn1,
+	.hero1-section-area .vl-btn2 { font-size: 21px !important; padding: 22px 40px !important; }
+	.hero1-section-area .images-content-area { padding: 34px 40px !important; }
+	.hero1-section-area .images-content-area h3 { font-size: 44px !important; }
+	.hero1-section-area .images-content-area p,
+	.hero1-section-area .images-content-area a { font-size: 22px !important; }
+	.hero1-section-area .images-content-area p { line-height: 1.7 !important; }
 }
-	@media (min-width: 2000px) {
-	.hero1-section-area { min-height: 1080px; }
-}
+
+/* 2560 x 1440 screens */
 @media (min-width: 2500px) {
-	.hero1-section-area { min-height: 1300px; }
+	.hero1-section-area { min-height: 90vh; display: flex; align-items: center; }
+	.hero1-section-area .container { width: 100%; max-width: 2200px; }
+	.hero1-section-area .hero1-header h1 { font-size: 108px !important; line-height: 1.3 !important; }
+	.hero1-section-area .hero1-header p { font-size: 29px !important; line-height: 1.7 !important; }
+	.hero1-section-area .vl-btn1,
+	.hero1-section-area .vl-btn2 { font-size: 26px !important; padding: 26px 50px !important; }
+	.hero1-section-area .images-content-area { padding: 44px 52px !important; }
+	.hero1-section-area .images-content-area h3 { font-size: 54px !important; }
+	.hero1-section-area .images-content-area p,
+	.hero1-section-area .images-content-area a { font-size: 27px !important; }
+	.hero1-section-area .images-content-area p { line-height: 1.7 !important; }
+	.hero1-section-area .time-box { font-size: 24px !important; }
+	.hero1-section-area .time-value { font-size: 56px !important; }
 }
 `
 
@@ -66,9 +91,9 @@ export default function Section1() {
 								
 								<div className="images-content-area" data-aos="fade-up" data-aos-duration={900}>
 									<h3>Annual Ticket</h3>
-									<div className="space12" />
+									<div className="space20" />
 									<Link href="/pricing-plan">KWD 2.500</Link>
-									<div className="space12" />
+									<div className="space18" />
 									<Link href="/event">One ticket. Four programmes. One year.</Link>
 									<div className="space16" />
 									<p>Healthy Lifestyle for Expatriates, Eid Ishal Evening, Onam Musical Evening and Family &amp; Mental Wellbeing.</p>
