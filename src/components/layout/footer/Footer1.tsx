@@ -1,5 +1,35 @@
 import Link from "@/components/common/Link"
 
+const quickLinks = [
+	{ label: "Events", href: "/event" },
+	{ label: "Annual Ticket", href: "/pricing-plan" },
+	{ label: "About Us & Company Profile", href: "/about" },
+	{ label: "Contact Us", href: "/contact" },
+	{ label: "FAQ", href: "/faq" },
+]
+
+const legalLinks = [
+	{ label: "Privacy Notice", href: "/privacy-notice" },
+	{ label: "Ticket Terms", href: "/booking" },
+	{ label: "Event Change / Cancellation Policy", href: "/refund-policy" },
+	{ label: "Subscription & Refund Policy", href: "/refund-policy" },
+]
+
+// TODO: replace the "/#" links with your real social media URLs
+const socialLinks = [
+	{ label: "Instagram", icon: "fa-instagram", href: "/#" },
+	{ label: "Facebook", icon: "fa-facebook-f", href: "/#" },
+	{ label: "YouTube", icon: "fa-youtube", href: "/#" },
+	{ label: "WhatsApp", icon: "fa-whatsapp", href: "/#" },
+]
+
+// TODO: fill in the official details (the PDF contact page still has placeholders)
+const CONTACT = {
+	email: "support@orumaevents.com",
+	phone: "+1 123 456 7890",
+	location: "Kuwait",
+	hours: "10AM-7PM",
+}
 
 export default function Footer1() {
 	return (
@@ -9,129 +39,91 @@ export default function Footer1() {
 					<div className="row">
 						<div className="col-lg-3 col-md-6">
 							<div className="footer-logo-area">
-								<img src="/assets/img/logo/logo2.png" alt="" />
+								<img src="/assets/img/logo/logo2.png" alt="Oruma Events" />
 								<div className="space16" />
-								<p>Culture • Learning • Wellbeing • Togetherness
-								</p>
+								<p>Events • Exhibitions • Conferences • Ticketing</p>
 								<div className="space24" />
 								<ul>
-									<li>
-										<Link href="/#"><i className="fa-brands fa-facebook-f" /></Link>
-									</li>
-									<li>
-										<Link href="/#"><i className="fa-brands fa-instagram" /></Link>
-									</li>
-									<li>
-										<Link href="/#"><i className="fa-brands fa-linkedin-in" /></Link>
-									</li>
-									<li>
-										<Link href="/#" className="m-0"><i className="fa-brands fa-pinterest-p" /></Link>
-									</li>
+									{socialLinks.map((s, i) => (
+										<li key={s.label}>
+											<Link
+												href={s.href}
+												aria-label={s.label}
+												title={s.label}
+												className={i === socialLinks.length - 1 ? "m-0" : undefined}
+											>
+												<i className={`fa-brands ${s.icon}`} />
+											</Link>
+										</li>
+									))}
 								</ul>
 							</div>
 						</div>
-						<div className="col-lg-2 col-md-6">
-						<div className="link-content">
-							<h3>Quick Links</h3>
-							<ul>
-								
-								
-								<li><Link href="/event">Events</Link></li>
-								<li><Link href="/faq">FAQs</Link></li>
-								<li><Link href="/">Booking</Link></li>
-								
-								<li><Link href="/contact">Contact Us</Link></li>
-							</ul>
+
+						<div className="col-lg-3 col-md-6">
+							<div className="link-content">
+								<h3>Quick Links</h3>
+								<ul>
+									{quickLinks.map((l) => (
+										<li key={l.label}><Link href={l.href}>{l.label}</Link></li>
+									))}
+								</ul>
+							</div>
 						</div>
-					</div>
+
+						<div className="col-lg-3 col-md-6">
+							<div className="link-content">
+								<h3>Legal</h3>
+								<ul>
+									{legalLinks.map((l) => (
+										<li key={l.label}><Link href={l.href}>{l.label}</Link></li>
+									))}
+								</ul>
+							</div>
+						</div>
+
 						<div className="col-lg-3 col-md-6">
 							<div className="link-content2">
 								<h3>Contact Us</h3>
 								<ul>
 									<li>
-										<Link href="/tel:+11234567890"><img src="/assets/img/icons/phn1.svg" alt="" />+1 123 456
-											7890</Link>
+										<a href={`mailto:${CONTACT.email}`}>
+											<img src="/assets/img/icons/mail1.svg" alt="" />{CONTACT.email}
+										</a>
 									</li>
 									<li>
-										<Link href="/#"><img src="/assets/img/icons/location1.svg" alt="" />Kuwait
-									</Link>
+										<a href={`tel:${CONTACT.phone.replace(/[^\d+]/g, "")}`}>
+											<img src="/assets/img/icons/phn1.svg" alt="" />{CONTACT.phone}
+										</a>
 									</li>
 									<li>
-										<Link href="/mailto:orumaevent@gmail.com"><img src="/assets/img/icons/mail1.svg" alt="" />oruma@gmail.com</Link>
+										<Link href="/contact">
+											<img src="/assets/img/icons/location1.svg" alt="" />{CONTACT.location}
+										</Link>
 									</li>
-									
+									<li>
+										<Link href="/contact">
+											<img src="/assets/img/icons/calender1.svg" alt="" />{CONTACT.hours}
+										</Link>
+									</li>
 								</ul>
 							</div>
 						</div>
-						<div className="col-lg-4 col-md-6">
-							<div className="footer-social-box">
-								<h3>Our Recent Event Gallery</h3>
-								<div className="space12" />
-								<div className="row">
-									<div className="col-lg-4 col-md-4 col-4">
-										<div className="img1">
-											<img src="/assets/img/all-images/footer/footer-img1.png" alt="" />
-											<div className="icons">
-												<Link href="/#"><i className="fa-brands fa-instagram" /></Link>
-											</div>
-										</div>
-									</div>
-									<div className="col-lg-4 col-md-4 col-4">
-										<div className="img1">
-											<img src="/assets/img/all-images/footer/footer-img2.png" alt="" />
-											<div className="icons">
-												<Link href="/#"><i className="fa-brands fa-instagram" /></Link>
-											</div>
-										</div>
-									</div>
-									<div className="col-lg-4 col-md-4 col-4">
-										<div className="img1">
-											<img src="/assets/img/all-images/footer/footer-img3.png" alt="" />
-											<div className="icons">
-												<Link href="/#"><i className="fa-brands fa-instagram" /></Link>
-											</div>
-										</div>
-									</div>
-									<div className="col-lg-4 col-md-4 col-4">
-										<div className="img1">
-											<img src="/assets/img/all-images/footer/footer-img4.png" alt="" />
-											<div className="icons">
-												<Link href="/#"><i className="fa-brands fa-instagram" /></Link>
-											</div>
-										</div>
-									</div>
-									<div className="col-lg-4 col-md-4 col-4">
-										<div className="img1">
-											<img src="/assets/img/all-images/footer/footer-img5.png" alt="" />
-											<div className="icons">
-												<Link href="/#"><i className="fa-brands fa-instagram" /></Link>
-											</div>
-										</div>
-									</div>
-									<div className="col-lg-4 col-md-4 col-4">
-										<div className="img1">
-											<img src="/assets/img/all-images/footer/footer-img6.png" alt="" />
-											<div className="icons">
-												<Link href="/#"><i className="fa-brands fa-instagram" /></Link>
-											</div>
-										</div>
-									</div>
-								</div>
-							</div>
-						</div>
 					</div>
+
 					<div className="space60" />
 					<div className="row">
 						<div className="col-lg-12">
 							<div className="copyright">
-								<p>©  Copyright {new Date().getFullYear()} All rights reserved. Powered by <a href="https://signroots.com/" target="_blank" rel="noopener noreferrer">signrOots</a></p>
+								<p>
+									Copyright © Oruma National Company (Oruma Events). All rights reserved. Powered by{" "}
+									<a href="https://signroots.com/" target="_blank" rel="noopener noreferrer">signrOots</a>
+								</p>
 							</div>
 						</div>
 					</div>
 				</div>
 			</div>
-
 		</>
 	)
 }
-
