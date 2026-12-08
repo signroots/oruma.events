@@ -100,16 +100,7 @@ export default function Section1() {
 								</div>
 							</div>
 						</div>
-						<div className="col-lg-1">
-							{/* Static boxes replace the Countdown (no confirmed event date yet) */}
-							<div className="timer">
-								<div className="time-box"><span className="time-value">1</span><br />Ticket</div>
-								<div className="space14" />
-								<div className="time-box"><span className="time-value">4</span><br />Events</div>
-								<div className="space14" />
-								<div className="time-box"><span className="time-value">1</span><br />Year</div>
-							</div>
-						</div>
+						
 					</div>
 				</div>
 			</div>

@@ -27360,5 +27360,8 @@ html {
 /* ===== Section 2: What we do ===== */
 .oruma-whatwedo-section { background: var(--o-paper); padding: 90px 0; border-block: 1px solid var(--o-line); }
 
-
+.header-search-btn,
+.search-icon,
+.header-search-form-wrapper,
+.body-overlay { display: none !important; }
 
