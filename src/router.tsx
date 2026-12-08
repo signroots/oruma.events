@@ -24,6 +24,12 @@ import Speakers from "@/pages/Speakers";
 import SpeakersSingle from "@/pages/SpeakersSingle";
 import Gallery from "@/pages/gallery";
 import Booking from "@/pages/booking";
+import HealthyLifestyle from "@/pages/healthy-lifestyle-for-expatriates";
+import PersonalExcellence from "@/pages/personal-excellence-meaningful-living";
+import SmartInvestments from "@/pages/smart-investments";
+import FamilyMentalWellbeing from "@/pages/family-and-mental-wellbeing";
+import ArtOfParenting from "@/pages/art-of-parenting";
+import RefundPolicy from "@/pages/RefundPolicy";
 
 export const router = createBrowserRouter([
     { path: "/", element: <Home /> },
@@ -50,5 +56,11 @@ export const router = createBrowserRouter([
      { path: "/booking", element: <Booking /> },
     { path: "/speakers", element: <Speakers /> },
     { path: "/speakers-single", element: <SpeakersSingle /> },
+        { path: "/event/healthy-lifestyle-for-expatriates", element: <HealthyLifestyle /> },
+        { path: "/event/personal-excellence-meaningful-living", element: <PersonalExcellence /> },
+        { path: "/event/smart-investments", element: <SmartInvestments /> },
+        { path: "/event/family-and-mental-wellbeing", element: <FamilyMentalWellbeing /> },
+        { path: "/event/art-of-parenting", element: <ArtOfParenting /> },
+        { path: "/refund-policy", element: <RefundPolicy /> },
     { path: "*", element: <NotFound /> },
 ]);
