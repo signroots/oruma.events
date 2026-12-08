@@ -2,68 +2,102 @@ import Layout from "@/components/layout/Layout"
 import Link from "@/components/common/Link"
 import Section9 from '@/components/sections/home1/section9'
 
-const purposes = [
-	"Learn useful information for everyday life",
-	"Celebrate cultural occasions together",
-	"Build stronger community connections",
-	"Encourage healthy living and family wellbeing",
-	"Participate in meaningful and enjoyable programmes",
+const whatWeDo = [
+	{ icon: "fa-microphone", text: "Conferences, meetings and scientific events" },
+	{ icon: "fa-store", text: "Exhibitions, trade fairs and camps" },
+	{ icon: "fa-users", text: "Festivals, parties and special events" },
+	{ icon: "fa-ticket", text: "Ticket sales for theatrical, sporting and entertainment events" },
+	{ icon: "fa-calendar-days", text: "Annual programmes, including the Oruma Annual Ticket" },
 ]
 
-const approach = [
-	{ title: "Welcoming", text: "Events where people from different backgrounds feel at home." },
-	{ title: "Practical", text: "Programmes that share useful information for everyday life." },
-	{ title: "Accessible", text: "Clear, straightforward formats that anyone can join comfortably." },
+const activities = [
+	{ title: "Entertainment Ticketing", text: "Ticket sales for theatrical and sporting events and all types of entertainment." },
+	{ title: "Exhibitions & Conferences", text: "Organizing exhibitions, conferences and camps." },
+	{ title: "Trade Fairs", text: "Organizing and managing trade fairs." },
+	{ title: "Meetings & Conferences", text: "Organizing and managing meetings and conferences." },
+	{ title: "Festivals & Events", text: "Organizing and managing festivals and events." },
+	{ title: "Conference Management", text: "Exhibition and Conference Management and Organization." },
+	{ title: "Scientific Conferences", text: "Organizing scientific and astronomical conferences and events." },
+	{ title: "Parties & Special Events", text: "Organizing parties and special events." },
+	{ title: "Trademark Registration", text: "Registration of trademarks." },
 ]
 
 const styles = `
-.oruma-about { --o-ink:#1d1a16; --o-muted:#5c564d; --o-gold:#FFBA00; --o-paper:#fffaf0; --o-line:#eadfc8; }
+.oruma-about { --o-ink:#1d1a16; --o-gold:#FFBA00; --o-paper:#fffaf0; --o-line:#eadfc8; }
 
-/* Intro */
-.oruma-intro { padding: 100px 0 70px; }
-.oruma-photos { position: relative; display: grid; grid-template-columns: 1.2fr 1fr; gap: 16px; }
-.oruma-photos img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.oruma-photos .main { grid-row: span 2; min-height: 460px; border-radius: 6px 90px 6px 6px; overflow: hidden; }
-.oruma-photos .sm { min-height: 222px; overflow: hidden; border-radius: 6px; }
-.oruma-photos .sm:last-of-type { border-radius: 6px 6px 90px 6px; }
-.oruma-badge { position: absolute; left: -18px; bottom: 28px; background: var(--o-gold); color: var(--o-ink); padding: 14px 22px; border-radius: 4px; font-weight: 700; box-shadow: 0 6px 0 var(--o-ink); }
-.oruma-chips { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-.oruma-chips span { background: var(--o-paper); border: 1px solid var(--o-line); border-radius: 999px; padding: 9px 18px; font-size: 15px; color: var(--o-ink); }
+/* breadcrumb current page in white */
+.oruma-about .inner-page-header .heading1 span { color: #fff !important; }
 
-/* Purpose */
-.oruma-purpose { background: var(--o-paper); padding: 90px 0; border-block: 1px solid var(--o-line); }
-.oruma-purpose .intro-text { max-width: 520px; margin: 16px auto 0; }
-.oruma-purpose-card { height: 100%; display: flex; gap: 18px; align-items: center; background: #fff; border: 1px solid var(--o-line); border-left: 5px solid var(--o-gold); border-radius: 6px; padding: 24px 26px; transition: transform .2s ease, box-shadow .2s ease; }
-.oruma-purpose-card:hover { transform: translateY(-3px); box-shadow: 0 10px 0 -4px var(--o-gold); }
-.oruma-purpose-card .icon { flex: none; width: 56px; height: 56px; border-radius: 50%; background: var(--o-gold); display: grid; place-items: center; }
-.oruma-purpose-card .icon img { width: 28px; height: 28px; }
-.oruma-purpose-card p { margin: 0; font-size: 18px; font-weight: 600; line-height: 1.45; color: var(--o-ink); }
+/* ===== About us (PDF page 11) ===== */
+.oruma-intro { padding: 90px 0 70px; }
 
-/* Approach */
-.oruma-approach { padding: 90px 0; }
-.oruma-approach .lead-text { max-width: 54ch; }
-.oruma-approach-list { display: grid; gap: 16px; }
-.oruma-approach-item { display: grid; grid-template-columns: auto 1fr; column-gap: 20px; align-items: start; padding: 22px 26px; border-radius: 6px 40px 6px 6px; background: var(--o-ink); }
-.oruma-approach-item:nth-child(2) { background: var(--o-gold); margin-left: 32px; }
-.oruma-approach-item i { grid-row: span 2; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--o-gold); color: var(--o-ink); }
-.oruma-approach-item:nth-child(2) i { background: var(--o-ink); color: var(--o-gold); }
-.oruma-approach-item h4 { margin: 0 0 4px; color: #fff; font-size: 22px; }
-.oruma-approach-item p { margin: 0; color: #e9e2d3; }
-.oruma-approach-item:nth-child(2) h4, .oruma-approach-item:nth-child(2) p { color: var(--o-ink); }
+.oruma-about-panel { border-radius: 10px; overflow: hidden; background: var(--o-ink); height: 100%; }
+.oruma-about-panel .panel-img img { display: block; width: 100%; height: 300px; object-fit: cover; }
+.oruma-about-panel .panel-body { padding: 30px 32px 34px; }
+.oruma-pill {
+	display: inline-block; margin-bottom: 14px; padding: 7px 18px;
+	background: var(--o-gold); color: var(--o-ink);
+	border-radius: 999px; font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+}
+.oruma-about-panel h2 { margin: 0 0 16px; color: #fff !important; line-height: 1.2; }
+.oruma-about-panel p { margin: 0 0 14px; color: #fff !important; line-height: 1.65; }
+.oruma-about-panel p.hl { margin: 0; color: var(--o-gold) !important; font-weight: 600; }
+
+/* What we do */
+.oruma-whatwedo h2 { margin-bottom: 8px; }
+.oruma-whatwedo .sub { margin-bottom: 22px; }
+.oruma-do-list { display: grid; gap: 12px; margin-bottom: 24px; }
+.oruma-do-item {
+	display: flex; align-items: center; gap: 16px;
+	padding: 12px 18px; background: #fff; border: 1px solid var(--o-line); border-radius: 8px;
+	box-shadow: 0 4px 14px rgba(0, 0, 0, .05);
+	transition: transform .2s ease, box-shadow .2s ease;
+}
+.oruma-do-item:hover { transform: translateX(6px); box-shadow: 0 8px 20px rgba(0, 0, 0, .1); }
+.oruma-do-item .ico {
+	flex: 0 0 46px; width: 46px; height: 46px; border-radius: 50%;
+	display: flex; align-items: center; justify-content: center;
+	background: var(--o-gold); color: var(--o-ink); font-size: 18px;
+}
+.oruma-do-item p { margin: 0; font-weight: 700; line-height: 1.4; color: var(--o-ink); }
+
+/* Our approach box */
+.oruma-approach-box { padding: 24px 28px; background: var(--o-ink); border-radius: 8px; }
+.oruma-approach-box .label {
+	margin: 0 0 8px; color: var(--o-gold) !important;
+	font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+}
+.oruma-approach-box p.text { margin: 0; color: #fff !important; line-height: 1.65; }
+
+/* ===== Company profile (PDF page 12) ===== */
+.oruma-profile { background: var(--o-paper); padding: 90px 0; border-top: 1px solid var(--o-line); }
+.oruma-profile .intro-text { max-width: 640px; margin: 16px auto 0; }
+
+.oruma-activity {
+	height: 100%; padding: 24px; background: #fff;
+	border: 1px solid var(--o-line); border-top: 4px solid var(--o-gold); border-radius: 8px;
+	transition: transform .2s ease, box-shadow .2s ease;
+}
+.oruma-activity:hover { transform: translateY(-5px); box-shadow: 0 12px 24px rgba(0, 0, 0, .1); }
+.oruma-activity .head { display: flex; align-items: center; gap: 14px; margin-bottom: 12px; }
+.oruma-activity .num {
+	flex: 0 0 40px; width: 40px; height: 40px; border-radius: 50%;
+	display: flex; align-items: center; justify-content: center;
+	background: var(--o-gold); color: var(--o-ink); font-weight: 700;
+}
+.oruma-activity h5 { margin: 0; line-height: 1.3; color: var(--o-ink); }
+.oruma-activity p { margin: 0; }
 
 @media (max-width: 991px) {
 	.oruma-intro { padding-top: 60px; }
-	.oruma-photos { margin-bottom: 56px; }
-	.oruma-badge { left: 12px; }
-	.oruma-approach-list { margin-top: 36px; }
-	.oruma-approach-item:nth-child(2) { margin-left: 0; }
+	.oruma-whatwedo { margin-top: 36px; }
 }
 @media (max-width: 575px) {
-	.oruma-photos .main { min-height: 320px; }
-	.oruma-photos .sm { min-height: 150px; }
+	.oruma-about-panel .panel-img img { height: 220px; }
+	.oruma-about-panel .panel-body { padding: 24px 22px 28px; }
 }
 @media (prefers-reduced-motion: reduce) {
-	.oruma-purpose-card { transition: none; }
+	.oruma-do-item, .oruma-activity { transition: none; }
 }
 `
 
@@ -74,7 +108,7 @@ export default function About() {
 			<Layout headerStyle={1} footerStyle={1}>
 				<div className="oruma-about">
 					{/*===== HEADER =======*/}
-					<div className="inner-page-header" style={{ backgroundImage: 'url(assets/img/bg/header-bg5.png)' }}>
+					<div className="inner-page-header" style={{ backgroundImage: 'url(/assets/img/bg/header-bg5.png)' }}>
 						<div className="container">
 							<div className="row">
 								<div className="col-lg-4 m-auto">
@@ -88,66 +122,108 @@ export default function About() {
 						</div>
 					</div>
 
-					{/*===== INTRO =======*/}
-					<section className="oruma-intro">
-						<div className="container">
-							<div className="row align-items-center">
-								<div className="col-lg-6">
-									<div className="oruma-photos">
-										<div className="main reveal image-anime">
-											<img src="/assets/img/all-images/about/about-img1.png" alt="Community members at an Oruma event" />
-										</div>
-										<div className="sm reveal image-anime">
-											<img src="/assets/img/all-images/about/about-img2.png" alt="" />
-										</div>
-										<div className="sm reveal image-anime">
-											<img src="/assets/img/all-images/about/about-img3.png" alt="" />
-										</div>
-										<Link href="/pricing-plan" className="oruma-badge">Join an event</Link>
-									</div>
-								</div>
-								<div className="col-lg-6">
-									<div className="about-header-area heading2">
-										<h5 data-aos="fade-left" data-aos-duration={800}>About Us</h5>
-										<div className="space16" />
-										<h2 className="text-anime-style-3">Bringing the Community Together</h2>
-										<div className="space16" />
-										<p data-aos="fade-left" data-aos-duration={900}>Oruma Events is a community-focused initiative that brings expatriates and families together through programmes centred on culture, learning, healthy living and family wellbeing.</p>
-										<div className="space16" />
-										<p data-aos="fade-left" data-aos-duration={1000}>Throughout the year, we organise carefully selected programmes that combine useful information with enjoyable community experiences.</p>
-										<div className="oruma-chips" data-aos="fade-left" data-aos-duration={1100}>
-											<span>Culture</span>
-											<span>Learning</span>
-											<span>Healthy living</span>
-											<span>Family wellbeing</span>
-										</div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</section>
+				{/*===== SECTION 1: ABOUT US =======*/}
+<section className="oruma-intro">
+	<div className="container">
+		<div className="row align-items-center">
+			<div className="col-lg-6">
+				<div className="oruma-photos">
+					<div className="main reveal image-anime">
+						<img src="/assets/img/all-images/about/about-img1.png" alt="Conference hall at an Oruma event" />
+					</div>
+					<div className="sm reveal image-anime">
+						<img src="/assets/img/all-images/about/about-img2.png" alt="" />
+					</div>
+					<div className="sm reveal image-anime">
+						<img src="/assets/img/all-images/about/about-img3.png" alt="" />
+					</div>
+					<Link href="/pricing-plan" className="oruma-badge">Join an event</Link>
+				</div>
+			</div>
+			<div className="col-lg-6">
+				<div className="about-header-area heading2">
+					<h5 data-aos="fade-left" data-aos-duration={800}>About Us</h5>
+					<div className="space16" />
+					<h2 className="text-anime-style-3">A Professional Events Company</h2>
+					<div className="space16" />
+					<p data-aos="fade-left" data-aos-duration={900}>
+						Oruma National Company, commonly known as Oruma Events, is a Kuwait-based company that
+						organises and manages events, exhibitions, conferences and ticketed programmes, with
+						business activities spanning event organisation, entertainment ticketing and trademark
+						registration.
+					</p>
+					<div className="space16" />
+					<p className="oruma-highlight" data-aos="fade-left" data-aos-duration={1000}>
+						Our Annual Ticket is one flagship programme within a much broader portfolio of event services.
+					</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
 
-					{/*===== OUR PURPOSE =======*/}
-					<section className="oruma-purpose">
+{/*===== SECTION 2: WHAT WE DO =======*/}
+<section className="oruma-whatwedo-section">
+	<div className="container">
+		<div className="row g-4 align-items-center">
+			<div className="col-lg-5">
+				<div className="heading2">
+					<h5 data-aos="fade-right" data-aos-duration={800}>What We Do</h5>
+					<div className="space16" />
+					<h2 className="text-anime-style-3">From One Meeting to a Full Year</h2>
+					<div className="space16" />
+					<p data-aos="fade-right" data-aos-duration={900}>
+						From a single meeting to a full-year programme, our work covers:
+					</p>
+					<div className="space24" />
+					<div className="oruma-approach-box" data-aos="fade-up" data-aos-duration={1000}>
+						<p className="label">Our Approach</p>
+						<p className="text">
+							We believe events should be well planned, professionally managed and accessible. Whether a
+							trade fair, a conference or a year-long programme, we deliver clear formats so every
+							participant can take part comfortably.
+						</p>
+					</div>
+				</div>
+			</div>
+			<div className="col-lg-7">
+				<div className="oruma-do-list">
+					{whatWeDo.map((w, i) => (
+						<div className="oruma-do-item" key={w.text} data-aos="fade-left" data-aos-duration={700 + i * 100}>
+							<div className="ico"><i className={`fa-solid ${w.icon}`} /></div>
+							<p>{w.text}</p>
+						</div>
+					))}
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+					{/*===== COMPANY PROFILE =======*/}
+					<section className="oruma-profile">
 						<div className="container">
 							<div className="row">
-								<div className="col-lg-6 m-auto">
+								<div className="col-lg-8 m-auto">
 									<div className="heading2 text-center space-margin60">
-										<h5>Our Purpose</h5>
-										<div className="space18" />
-										<h2 className="text-anime-style-3">A Welcoming Platform</h2>
-										<p className="intro-text">Our purpose is to create a welcoming platform where community members can:</p>
+										<h5>Business Activities</h5>
+										<div className="space16" />
+										<h2 className="text-anime-style-3">Company Profile</h2>
+										<p className="intro-text">
+											Oruma National Company, trading as Oruma Events, operates across the following business activities.
+										</p>
 									</div>
 								</div>
 							</div>
-							<div className="row g-4 justify-content-center">
-								{purposes.map((item, i) => (
-									<div className="col-lg-4 col-md-6" key={item} data-aos="fade-up" data-aos-duration={800 + i * 100}>
-										<div className="oruma-purpose-card">
-											<div className="icon">
-												<img src="/assets/img/icons/choose-icons1.svg" alt="" />
+							<div className="row g-4">
+								{activities.map((a, i) => (
+									<div className="col-lg-4 col-md-6" key={a.title} data-aos="fade-up" data-aos-duration={700 + (i % 3) * 150}>
+										<div className="oruma-activity">
+											<div className="head">
+												<span className="num">{i + 1}</span>
+												<h5>{a.title}</h5>
 											</div>
-											<p>{item}</p>
+											<p>{a.text}</p>
 										</div>
 									</div>
 								))}
@@ -155,35 +231,8 @@ export default function About() {
 						</div>
 					</section>
 
-					{/*===== OUR APPROACH =======*/}
-					<section className="oruma-approach">
-						<div className="container">
-							<div className="row align-items-center">
-								<div className="col-lg-6">
-									<div className="heading2">
-										<h5 data-aos="fade-right" data-aos-duration={800}>Our Approach</h5>
-										<div className="space16" />
-										<h2 className="text-anime-style-3">Welcoming, Practical and Accessible</h2>
-										<div className="space16" />
-										<p className="lead-text" data-aos="fade-right" data-aos-duration={900}>We believe community events should be welcoming, practical and accessible. Our programmes are designed in clear, straightforward formats so participants from different backgrounds can comfortably take part.</p>
-									</div>
-								</div>
-								<div className="col-lg-6">
-									<div className="oruma-approach-list">
-										{approach.map((a, i) => (
-											<div className="oruma-approach-item" key={a.title} data-aos="fade-left" data-aos-duration={800 + i * 150}>
-												<i className="fa-solid fa-check" />
-												<h4>{a.title}</h4>
-												<p>{a.text}</p>
-											</div>
-										))}
-									</div>
-								</div>
-							</div>
-						</div>
-					</section>
 					{/*===== CTA AREA STARTS =======*/}
-						<Section9 />
+					<Section9 />
 					{/*===== CTA AREA ENDS =======*/}
 				</div>
 			</Layout>
