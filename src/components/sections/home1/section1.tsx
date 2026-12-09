@@ -81,7 +81,7 @@ export default function Section1() {
 								</p>
 								<div className="space32" />
 								<div className="btn-area1" data-aos="fade-left" data-aos-duration={1100}>
-									<Link href="/pricing-plan" className="vl-btn1">Buy Annual Ticket</Link>
+									<Link href="/booking" className="vl-btn1">Buy Annual Ticket</Link>
 									<Link href="/event" className="vl-btn2">Explore Programmes</Link>
 								</div>
 							</div>
