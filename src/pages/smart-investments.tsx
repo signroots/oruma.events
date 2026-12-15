@@ -116,7 +116,7 @@ export default function SmartInvestments() {
 										<p>{p.description}</p>
 										<div className="space20" />
 										<div className="btn-area1" style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
-											<Link href="/pricing-plan" className="vl-btn1"><span className="demo">Buy Our Ticket</span></Link>
+											<Link href="/booking" className="vl-btn1"><span className="demo">Buy Our Ticket</span></Link>
 											<Link href="/pricing-plan#ticket-status" className="vl-btn1"><span className="demo">Check Ticket Status</span></Link>
 										</div>
 									</div>
