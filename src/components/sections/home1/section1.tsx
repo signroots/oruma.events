@@ -96,7 +96,7 @@ export default function Section1() {
 									<div className="space18" />
 									<Link href="/event">One ticket. Five programmes. One year.</Link>
 									<div className="space16" />
-									<p>Healthy Lifestyle for Expatriates, Eid Ishal Evening, Onam Musical Evening and Family &amp; Mental Wellbeing.</p>
+									<p>Healthy Lifestyle for Expatriates, Smart Investments, Family & Mental Wellbeing &amp; Art of Parenting.</p>
 								</div>
 							</div>
 						</div>

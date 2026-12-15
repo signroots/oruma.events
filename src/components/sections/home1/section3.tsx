@@ -108,10 +108,10 @@ export default function Section3() {
 							<div className="event-header heading2 space-margin60 text-center">
 								<h5 data-aos="fade-left" data-aos-duration={800}>Planned programme periods</h5>
 								<div className="space16" />
-								<h2 className="text-anime-style-3">Annual Ticket Programmes</h2>
+								<h2 className="text-anime-style-3">Explore the Programmes</h2>
 								<div className="space16" />
 								<p>
-									Your Annual Ticket gives access to five programmes planned for the year, from healthy
+									One Ticket gives access to five programmes planned for the year, from healthy
 									living and personal growth to parenting, family relationships and wellbeing.
 								</p>
 							</div>
