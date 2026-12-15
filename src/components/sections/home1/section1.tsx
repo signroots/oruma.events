@@ -94,7 +94,7 @@ export default function Section1() {
 									<div className="space20" />
 									<Link href="/pricing-plan">KWD 2.500</Link>
 									<div className="space18" />
-									<Link href="/event">One ticket. Five programmes. One year.</Link>
+									<Link href="/event">One ticket. Five programmes.</Link>
 									<div className="space16" />
 									<p>Healthy Lifestyle for Expatriates, Smart Investments, Family & Mental Wellbeing &amp; Art of Parenting.</p>
 								</div>
