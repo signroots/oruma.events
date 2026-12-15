@@ -67,7 +67,7 @@ export default function Popup() {
 							<i className="fa-solid fa-arrow-right" />
 						</span>
 					</Link>
-					<p className="no-thanks">No thanks</p>
+					
 				</div>
 			</div>
 		</>
