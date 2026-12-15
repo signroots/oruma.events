@@ -1,7 +1,6 @@
 import Countdown from '@/components/elements/Countdown'
 import Layout from "@/components/layout/Layout"
 import Link from "@/components/common/Link"
-import Section9 from '@/components/sections/home1/section9'
 
 const programme = {
 	title: "Family & Mental Wellbeing",
@@ -29,13 +28,15 @@ const programme = {
 		name: "Dr. Sharafudheen Kadambot",
 		role: "PhD, M.Phil., MSc in Counselling Psychology",
 		bio: "Psychologist with nearly two decades of experience in counselling, psychotherapy and mental health advocacy, with advanced studies across multiple esteemed institutions.",
-		photo:  "/assets/img/all-images/programms/dr-sharafudheen-kadambot.png"
+		photo: "/assets/img/all-images/programms/dr-sharafudheen-kadambot.png",
 	},
 }
 
 const TBA = "To be announced"
 
 const styles = `
+.prog-detail .inner-page-header .heading1 span { color: #fff !important; }
+
 .prog-detail .detail-img img { display: block; width: 100%; height: 420px; object-fit: cover; border-radius: 8px; }
 .prog-detail .detail-card { height: 100%; padding: 24px; border: 1px solid rgba(0, 0, 0, .12); border-radius: 8px; }
 .prog-detail .detail-card h5 { margin-bottom: 12px; }
@@ -45,12 +46,34 @@ const styles = `
 .prog-detail .detail-list { list-style: none; padding: 0; margin: 0; }
 .prog-detail .detail-list li { display: block; margin-bottom: 10px; }
 .prog-detail .detail-list img { width: 20px; height: 20px; margin-right: 10px; vertical-align: middle; }
-.prog-detail .speaker-wrap { display: flex; gap: 24px; align-items: flex-start; flex-wrap: wrap; }
-.prog-detail .speaker-wrap img { width: 140px; height: 140px; object-fit: cover; border-radius: 8px; }
-.prog-detail .speaker-label { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 6px; }
-.prog-detail .speaker-name { font-weight: 700; margin: 0 0 4px; }
-.prog-detail .speaker-role { font-weight: 600; font-size: 14px; margin: 0 0 8px; }
 .prog-detail .pager { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+/* speaker panel (filled) */
+.prog-detail .speaker-panel {
+	display: flex; gap: 24px; align-items: stretch;
+	padding: 16px; background: #0f4c45; border-radius: 6px;
+}
+.prog-detail .speaker-panel .speaker-photo {
+	flex: 0 0 150px; width: 150px; min-height: 170px;
+	object-fit: cover; object-position: center top; border-radius: 2px;
+}
+.prog-detail .speaker-panel .speaker-info { flex: 1; min-width: 0; }
+.prog-detail .speaker-panel .speaker-label {
+	margin: 0 0 4px; color: #f2a93b !important;
+	font-size: 14px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+}
+.prog-detail .speaker-panel .speaker-name {
+	margin: 0 0 6px; color: #fff !important;
+	font-family: Georgia, "Times New Roman", serif; font-size: 28px; font-weight: 700; line-height: 1.25;
+}
+.prog-detail .speaker-panel .speaker-role { margin: 0 0 8px; color: #f2a93b !important; font-size: 15px; font-weight: 700; }
+.prog-detail .speaker-panel .speaker-bio { margin: 0; color: #fff !important; font-size: 15px; line-height: 1.5; }
+
+@media (max-width: 575px) {
+	.prog-detail .speaker-panel { flex-direction: column; }
+	.prog-detail .speaker-panel .speaker-photo { width: 100%; flex-basis: auto; height: 260px; }
+	.prog-detail .speaker-panel .speaker-name { font-size: 22px; }
+}
 `
 
 export default function FamilyMentalWellbeing() {
@@ -93,7 +116,7 @@ export default function FamilyMentalWellbeing() {
 										<div className="space20" />
 										<div className="btn-area1" style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
 											<Link href="/pricing-plan" className="vl-btn1"><span className="demo">Buy Ticket</span></Link>
-											<Link href="/ticket-status" className="vl-btn1"><span className="demo">Check Ticket Status</span></Link>
+											<Link href="/pricing-plan#ticket-status" className="vl-btn1"><span className="demo">Check Ticket Status</span></Link>
 										</div>
 									</div>
 								</div>
@@ -116,13 +139,13 @@ export default function FamilyMentalWellbeing() {
 										<p className="info-value">{p.time || TBA}</p>
 									</div>
 									<div className="col-lg-3 col-md-6 info-item">
-									<p className="info-label">Platform</p>
-									<p className="info-value">{p.platform}</p>
-								</div>
+										<p className="info-label">Platform</p>
+										<p className="info-value">{p.platform}</p>
+									</div>
 								</div>
 							</div>
 							<p style={{ fontStyle: "italic", marginTop: 12 }}>
-								The planned programme period is provided for advance information. Please check this page for the confirmed event date, time and venue.
+								The planned programme period is provided for advance information. Please check this page for the confirmed event date, time and platform.
 							</p>
 
 							<div className="space30" />
@@ -162,7 +185,7 @@ export default function FamilyMentalWellbeing() {
 										<p><strong>Please note:</strong> {p.note}</p>
 										<p>
 											Programme arrangements may be updated where necessary. Check this page for the latest
-											date, time, venue and entry arrangements.
+											date, time, platform and entry arrangements.
 										</p>
 									</div>
 								</div>
@@ -170,15 +193,14 @@ export default function FamilyMentalWellbeing() {
 
 							<div className="space30" />
 
-							<div className="detail-card">
-								<div className="speaker-wrap">
-									{p.speaker.photo && <img src={p.speaker.photo} alt={p.speaker.name} />}
-									<div style={{ flex: 1, minWidth: 240 }}>
-										<p className="speaker-label">Speaker</p>
-										<p className="speaker-name">{p.speaker.name}</p>
-										<p className="speaker-role">{p.speaker.role}</p>
-										<p style={{ margin: 0 }}>{p.speaker.bio}</p>
-									</div>
+							{/* speaker */}
+							<div className="speaker-panel">
+								{p.speaker.photo && <img className="speaker-photo" src={p.speaker.photo} alt={p.speaker.name} />}
+								<div className="speaker-info">
+									<p className="speaker-label">Speaker</p>
+									<p className="speaker-name">{p.speaker.name}</p>
+									<p className="speaker-role">{p.speaker.role}</p>
+									<p className="speaker-bio">{p.speaker.bio}</p>
 								</div>
 							</div>
 
@@ -194,8 +216,6 @@ export default function FamilyMentalWellbeing() {
 							</p>
 						</div>
 					</div>
-
-				
 
 					<div className="cta1-section-area d-lg-none d-block">
 						<div className="container">
