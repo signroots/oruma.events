@@ -32,7 +32,7 @@ const styles = `
 .ticket-page .inner-page-header .heading1 span { color: #fff !important; }
 .ticket-page .tp-area { background: var(--tp-cream); }
 
-/* ===== Ticket  ===== */
+/* ===== Ticket ===== */
 .ticket-page .tp-lead { max-width: 560px; }
 .ticket-page .price-card {
 	margin-top: 28px; padding: 30px 32px; background: var(--tp-dark);
@@ -67,8 +67,9 @@ const styles = `
 .ticket-page .step-card h5 { margin: 0 0 4px; color: var(--tp-green); }
 .ticket-page .step-card p { margin: 0; }
 
-/* ===== Check ticket status (PDF page 10) ===== */
+/* ===== Check ticket status ===== */
 .ticket-page .status-area { padding-top: 0; }
+.ticket-page .status-wrap { max-width: 660px; margin: 0 auto; }
 .ticket-page .status-card { padding: 30px; background: #fff; border-radius: 12px; box-shadow: 0 6px 22px rgba(15, 76, 69, .08); }
 .ticket-page .status-card h5 { margin-bottom: 14px; color: var(--tp-green); }
 .ticket-page .status-card input {
@@ -77,7 +78,8 @@ const styles = `
 	font-size: 17px; letter-spacing: .08em; outline: none;
 }
 .ticket-page .status-card input:focus { border-color: var(--tp-gold); }
-.ticket-page .privacy-note { display: flex; align-items: center; gap: 10px; margin: 18px 0 0; font-size: 14px; }
+.ticket-page .status-card .btn-area1 { text-align: center; }
+.ticket-page .privacy-note { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 18px 0 0; font-size: 14px; }
 .ticket-page .privacy-note i { color: var(--tp-green); }
 .ticket-page .privacy-note a { color: var(--tp-rust) !important; font-weight: 700; text-decoration: underline; }
 
@@ -90,25 +92,11 @@ const styles = `
 .ticket-page .result-box.none { background: #eceeed; border-color: #5d6b66; }
 .ticket-page .result-box.invalid { background: #e3eceb; border-color: var(--tp-dark); }
 
-.ticket-page .badge-list .badge-row {
-	display: flex; gap: 16px; align-items: center; margin-bottom: 14px; padding: 16px 18px;
-	background: #fff; border-radius: 8px; box-shadow: 0 6px 22px rgba(15, 76, 69, .06);
-}
-.ticket-page .badge-pill {
-	flex: 0 0 132px; padding: 8px 12px; text-align: center; color: #fff;
-	border-radius: 999px; font-size: 13px; font-weight: 700;
-}
-.ticket-page .badge-pill.valid { background: var(--tp-green); }
-.ticket-page .badge-pill.expired { background: var(--tp-rust); }
-.ticket-page .badge-pill.none { background: #5d6b66; }
-.ticket-page .badge-pill.invalid { background: var(--tp-dark); }
-.ticket-page .badge-row p { margin: 0; font-size: 15px; }
-.ticket-page .mask-note { margin-top: 6px; padding: 14px 18px; background: #f1e6d0; border-radius: 6px; font-size: 15px; }
+.ticket-page .mask-note { margin-top: 14px; padding: 14px 18px; background: #f1e6d0; border-radius: 6px; font-size: 15px; text-align: center; }
 
 @media (max-width: 767px) {
 	.ticket-page .price-card ul { grid-template-columns: 1fr; }
 	.ticket-page .price-card .tp-price { font-size: 42px; }
-	.ticket-page .badge-row { flex-direction: column; align-items: flex-start; }
 }
 @media (prefers-reduced-motion: reduce) { .ticket-page .step-card { transition: none; } }
 `
@@ -161,13 +149,13 @@ export default function PricingPlan() {
 						</div>
 					</div>
 
-					{/*===== TICKET=======*/}
+					{/*===== TICKET =======*/}
 					<div className="pricing-lan-section-area sp1 tp-area">
 						<div className="container">
 							<div className="row g-5 align-items-start">
 								<div className="col-lg-6">
 									<div className="heading2">
-										<h2 className="text-anime-style-3">One Ticket. Five Programmes. One Year of Experiences.</h2>
+										<h2 className="text-anime-style-3">One Ticket. Five Programmes.</h2>
 										<div className="space16" />
 										<p className="tp-lead">
 											The Oruma Events Ticket provides access to the five scheduled programmes during the
@@ -209,101 +197,75 @@ export default function PricingPlan() {
 						</div>
 					</div>
 
-					{/*===== CHECK TICKET STATUS (PDF page 10) =======*/}
+					{/*===== CHECK TICKET STATUS =======*/}
 					<div className="sp1 tp-area status-area" id="ticket-status">
 						<div className="container">
-							<div className="row g-5 align-items-start">
-								<div className="col-lg-6">
-									<div className="heading2">
-										<h2 className="text-anime-style-3">Quickly Check Your Ticket</h2>
-										<div className="space16" />
-										<p>Use the Ticket Status facility to check whether your Ticket is currently active.</p>
-									</div>
-									<div className="space24" />
-									<div className="status-card">
-										<h5>Enter your Kuwait Civil ID Number</h5>
-										<input
-											type="text"
-											inputMode="numeric"
-											maxLength={12}
-											placeholder="Civil ID Number (12 digits)"
-											value={civilId}
-											onChange={(e) => {
-												setCivilId(e.target.value.replace(/\D/g, ""))
-												setStatus("idle")
-											}}
-											onKeyDown={(e) => e.key === "Enter" && handleCheck()}
-										/>
-										<div className="btn-area1">
-											<button type="button" className="vl-btn1" onClick={handleCheck} disabled={loading}>
-												{loading ? "Checking…" : "Check Status"}
-											</button>
-										</div>
-										<p className="privacy-note">
-											<i className="fa-solid fa-lock" />
-											<span>Your Civil ID is used only for ticket verification. <Link href="/privacy-notice">Privacy Notice</Link></span>
-										</p>
-
-										{status === "valid" && (
-											<div className="result-box valid">
-												<p className="rb-title">Valid Ticket</p>
-												<p>Your Ticket is active and valid until {validUntil || "[validity date]"}.</p>
-												<p className="rb-id">Civil ID: {masked}</p>
-											</div>
-										)}
-										{status === "expired" && (
-											<div className="result-box expired">
-												<p className="rb-title">Expired Ticket</p>
-												<p>Your Ticket is no longer valid. Please check your ticket details or contact Oruma Events for assistance.</p>
-												<p className="rb-id">Civil ID: {masked}</p>
-											</div>
-										)}
-										{status === "none" && (
-											<div className="result-box none">
-												<p className="rb-title">No Ticket Found</p>
-												<p>We could not find an Ticket matching the information entered. Please check the Civil ID number and try again.</p>
-												<p className="rb-id">Civil ID: {masked}</p>
-											</div>
-										)}
-										{status === "invalid" && (
-											<div className="result-box invalid">
-												<p className="rb-title">Invalid Entry</p>
-												<p>Please enter a valid 12-digit Kuwait Civil ID number.</p>
-											</div>
-										)}
-									</div>
+							<div className="status-wrap">
+								<div className="heading2 text-center">
+									<h2 className="text-anime-style-3">Quickly Check Your Ticket</h2>
+									<div className="space16" />
+									<p>Use the Ticket Status facility to check whether your Ticket is currently active.</p>
 								</div>
-
-								<div className="col-lg-6">
-									<div className="heading2">
-										<h2 className="how-title">Status messages</h2>
+								<div className="space30" />
+								<div className="status-card" data-aos="fade-up" data-aos-duration={800}>
+									<h5>Enter your Kuwait Civil ID Number</h5>
+									<input
+										type="text"
+										inputMode="numeric"
+										maxLength={12}
+										placeholder="Civil ID Number (12 digits)"
+										value={civilId}
+										onChange={(e) => {
+											setCivilId(e.target.value.replace(/\D/g, ""))
+											setStatus("idle")
+										}}
+										onKeyDown={(e) => e.key === "Enter" && handleCheck()}
+									/>
+									<div className="btn-area1">
+										<button type="button" className="vl-btn1" onClick={handleCheck} disabled={loading}>
+											{loading ? "Checking…" : "Check Status"}
+										</button>
 									</div>
-									<div className="badge-list">
-										<div className="badge-row">
-											<span className="badge-pill valid">Valid Ticket</span>
-											<p>Your Ticket is active and valid until [validity date].</p>
+
+									{status === "valid" && (
+										<div className="result-box valid">
+											<p className="rb-title">Valid Ticket</p>
+											<p>Your Ticket is active and valid until {validUntil || "[validity date]"}.</p>
+											<p className="rb-id">Civil ID: {masked}</p>
 										</div>
-										<div className="badge-row">
-											<span className="badge-pill expired">Expired Ticket</span>
+									)}
+									{status === "expired" && (
+										<div className="result-box expired">
+											<p className="rb-title">Expired Ticket</p>
 											<p>Your Ticket is no longer valid. Please check your ticket details or contact Oruma Events for assistance.</p>
+											<p className="rb-id">Civil ID: {masked}</p>
 										</div>
-										<div className="badge-row">
-											<span className="badge-pill none">No Ticket Found</span>
-											<p>We could not find an Ticket matching the information entered. Please check the Civil ID number and try again.</p>
+									)}
+									{status === "none" && (
+										<div className="result-box none">
+											<p className="rb-title">No Ticket Found</p>
+											<p>We could not find a Ticket matching the information entered. Please check the Civil ID number and try again.</p>
+											<p className="rb-id">Civil ID: {masked}</p>
 										</div>
-										<div className="badge-row">
-											<span className="badge-pill invalid">Invalid Entry</span>
+									)}
+									{status === "invalid" && (
+										<div className="result-box invalid">
+											<p className="rb-title">Invalid Entry</p>
 											<p>Please enter a valid 12-digit Kuwait Civil ID number.</p>
 										</div>
-										<div className="mask-note">
-											For privacy, results mask most digits: <strong>Civil ID: ********1234</strong>
-										</div>
+									)}
+
+									<p className="privacy-note">
+										<i className="fa-solid fa-lock" />
+										<span>Your Civil ID is used only for ticket verification. <Link href="/privacy-notice">Privacy Notice</Link></span>
+									</p>
+									<div className="mask-note">
+										For privacy, results mask most digits: <strong>Civil ID: ********1234</strong>
 									</div>
 								</div>
 							</div>
 						</div>
 					</div>
-
 				</div>
 			</Layout>
 		</>
