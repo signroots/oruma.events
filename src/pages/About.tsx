@@ -7,7 +7,7 @@ const whatWeDo = [
 	{ icon: "fa-store", text: "Exhibitions, trade fairs and camps" },
 	{ icon: "fa-users", text: "Festivals, parties and special events" },
 	{ icon: "fa-ticket", text: "Ticket sales for theatrical, sporting and entertainment events" },
-	{ icon: "fa-calendar-days", text: "Annual programmes, including the Oruma Annual Ticket" },
+	{ icon: "fa-calendar-days", text: "Year-round programmes, including the Oruma Events Ticket" },
 ]
 
 const activities = [
@@ -154,7 +154,7 @@ export default function About() {
 					</p>
 					<div className="space16" />
 					<p className="oruma-highlight" data-aos="fade-left" data-aos-duration={1000}>
-						Our Annual Ticket is one flagship programme within a much broader portfolio of event services.
+						Our Ticket is one flagship programme within a much broader portfolio of event services.
 					</p>
 				</div>
 			</div>

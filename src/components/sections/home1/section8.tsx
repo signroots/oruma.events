@@ -22,7 +22,7 @@ const updates = [
 		image: "/assets/img/all-images/programms/musical.jpg",
 		icon: "check2",
 		label: "Your ticket",
-		title: "How to check your Annual Ticket",
+		title: "How to check your Ticket",
 		href: "/faq",
 		button: "Learn More",
 	},

@@ -4,7 +4,7 @@ import Link from "@/components/common/Link"
 
 
 const enquiryTypes = [
-	"Annual Ticket",
+	"Ticket",
 	"Ticket Status",
 	"Healthy Lifestyle Programme",
 	"Eid Ishal Evening",

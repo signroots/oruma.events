@@ -87,7 +87,7 @@ export default function PersonalExcellence() {
 										<p><strong>{p.intro}</strong></p>
 										<div className="space20" />
 										<div className="btn-area1" style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
-											<Link href="/pricing-plan" className="vl-btn1"><span className="demo">Buy Annual Ticket</span></Link>
+											<Link href="/pricing-plan" className="vl-btn1"><span className="demo">Buy Our Ticket</span></Link>
 											<Link href="/ticket-status" className="vl-btn1"><span className="demo">Check Ticket Status</span></Link>
 										</div>
 									</div>
@@ -146,7 +146,7 @@ export default function PersonalExcellence() {
 									<div className="detail-card">
 										<h5>Who Can Attend?</h5>
 										<p>
-											This programme is available to eligible Oruma Events Annual Ticket holders. Any
+											This programme is available to eligible Oruma Events Ticket holders. Any
 											programme-specific registration or entry requirements will be communicated before the event.
 										</p>
 									</div>

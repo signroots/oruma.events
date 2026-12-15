@@ -6,12 +6,12 @@ type FaqItem = { q: string; a: React.ReactNode }
 
 const faqs: FaqItem[] = [
 	{
-		q: "What is the Oruma Events Annual Ticket?",
-		a: "The Annual Ticket provides access to eligible Oruma Events programmes during the stated ticket-validity period.",
+		q: "What is the Oruma Events Ticket?",
+		a: "The Ticket provides access to eligible Oruma Events programmes during the stated ticket-validity period.",
 	},
 	{
-		q: "How much does the Annual Ticket cost?",
-		a: "The current proposed landing page shows an Annual Ticket price of KWD 2.500.",
+		q: "How much does the Ticket cost?",
+		a: "The current proposed landing page shows an Ticket price of KWD 2.500.",
 	},
 	{
 		q: "Which programmes are included?",
@@ -37,7 +37,7 @@ const faqs: FaqItem[] = [
 		q: "Who should I contact if I have a ticket problem?",
 		a: (
 			<>
-				Use the <Link href="/contact">Contact Us</Link> page and select Annual Ticket or Ticket Status as the enquiry type.
+				Use the <Link href="/contact">Contact Us</Link> page and select Ticket or Ticket Status as the enquiry type.
 			</>
 		),
 	},
@@ -142,7 +142,7 @@ export default function Faq() {
 							<div className="oruma-faq-help">
 								<div>
 									<h3>Still need help with your ticket?</h3>
-									<p>Contact us and choose Annual Ticket or Ticket Status as the enquiry type.</p>
+									<p>Contact us and choose Our Ticket or Ticket Status as the enquiry type.</p>
 								</div>
 								<Link href="/contact" className="vl-btn1">Contact Us</Link>
 							</div>

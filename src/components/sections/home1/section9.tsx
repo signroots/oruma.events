@@ -19,12 +19,12 @@ export default function Section9() {
 										<div className="time-box" style={{ margin: "0 26px 0 0" }}><span className="time-value">1</span><br />Year</div>
 									</div>
 									<div className="btn-area1">
-										<Link href="/pricing-plan" className="vl-btn1">Buy Annual Ticket</Link>
+										<Link href="/pricing-plan" className="vl-btn1">Buy Ticket</Link>
 									</div>
 								</div>
 								<ul>
 									<li>
-										<Link href="/pricing-plan"><img src="/assets/img/icons/calender1.svg" alt="" />Annual Ticket – KWD 2.500</Link>
+										<Link href="/pricing-plan"><img src="/assets/img/icons/calender1.svg" alt="" />Ticket – KWD 2.500</Link>
 									</li>
 									<li className="m-0">
 										<Link href="/event"><img src="/assets/img/icons/clock1.svg" alt="" />Dates, times and venues announced separately</Link>

@@ -13,9 +13,9 @@ const included = [
 ]
 
 const steps = [
-	{ title: "Purchase the Annual Ticket", text: "Complete the ticket registration and payment process." },
+	{ title: "Purchase the Ticket", text: "Complete the ticket registration and payment process." },
 	{ title: "Receive your ticket confirmation", text: "Your ticket is linked to the registration information provided during purchase." },
-	{ title: "Check your ticket when required", text: "Use the Ticket Status facility to confirm whether the Annual Ticket is currently valid." },
+	{ title: "Check your ticket when required", text: "Use the Ticket Status facility to confirm whether the Ticket is currently valid." },
 	{ title: "Attend eligible programmes", text: "Check the relevant programme page for the confirmed date, time, venue and entry arrangements once announced." },
 ]
 
@@ -32,7 +32,7 @@ const styles = `
 .ticket-page .inner-page-header .heading1 span { color: #fff !important; }
 .ticket-page .tp-area { background: var(--tp-cream); }
 
-/* ===== Annual ticket (PDF page 9) ===== */
+/* ===== Ticket  ===== */
 .ticket-page .tp-lead { max-width: 560px; }
 .ticket-page .price-card {
 	margin-top: 28px; padding: 30px 32px; background: var(--tp-dark);
@@ -152,7 +152,7 @@ export default function PricingPlan() {
 							<div className="row">
 								<div className="col-lg-9 m-auto">
 									<div className="heading1 text-center">
-										<h1>Annual Ticket</h1>
+										<h1>Booking</h1>
 										<div className="space20" />
 										<Link href="/">Home <i className="fa-solid fa-angle-right" /> <span>Booking</span></Link>
 									</div>
@@ -161,7 +161,7 @@ export default function PricingPlan() {
 						</div>
 					</div>
 
-					{/*===== ANNUAL TICKET (PDF page 9) =======*/}
+					{/*===== TICKET=======*/}
 					<div className="pricing-lan-section-area sp1 tp-area">
 						<div className="container">
 							<div className="row g-5 align-items-start">
@@ -170,22 +170,22 @@ export default function PricingPlan() {
 										<h2 className="text-anime-style-3">One Ticket. Five Programmes. One Year of Experiences.</h2>
 										<div className="space16" />
 										<p className="tp-lead">
-											The Oruma Events Annual Ticket provides access to the five scheduled programmes during the
+											The Oruma Events Ticket provides access to the five scheduled programmes during the
 											ticket-validity period.
 										</p>
 									</div>
 
 									<div className="price-card" data-aos="fade-up" data-aos-duration={800}>
-										<p className="tp-label">Annual Ticket Price</p>
+										<p className="tp-label">Ticket Price</p>
 										<p className="tp-price">KWD 2.500</p>
-										<p className="tp-includes">Your Annual Ticket includes</p>
+										<p className="tp-includes">Your Ticket includes</p>
 										<ul>
 											{included.map((t) => (
 												<li key={t}><i className="fa-solid fa-check" />{t}</li>
 											))}
 										</ul>
 										<div className="btn-area1">
-											<Link href="/booking" className="vl-btn1">Buy Annual Ticket</Link>
+											<Link href="/booking" className="vl-btn1">Buy Ticket</Link>
 										</div>
 									</div>
 									<Link href="/refund-policy" className="tp-refund">Refund questions? See the Subscription &amp; Refund Policy →</Link>
@@ -215,9 +215,9 @@ export default function PricingPlan() {
 							<div className="row g-5 align-items-start">
 								<div className="col-lg-6">
 									<div className="heading2">
-										<h2 className="text-anime-style-3">Quickly Check Your Annual Ticket</h2>
+										<h2 className="text-anime-style-3">Quickly Check Your Ticket</h2>
 										<div className="space16" />
-										<p>Use the Ticket Status facility to check whether your Annual Ticket is currently active.</p>
+										<p>Use the Ticket Status facility to check whether your Ticket is currently active.</p>
 									</div>
 									<div className="space24" />
 									<div className="status-card">
@@ -247,21 +247,21 @@ export default function PricingPlan() {
 										{status === "valid" && (
 											<div className="result-box valid">
 												<p className="rb-title">Valid Ticket</p>
-												<p>Your Annual Ticket is active and valid until {validUntil || "[validity date]"}.</p>
+												<p>Your Ticket is active and valid until {validUntil || "[validity date]"}.</p>
 												<p className="rb-id">Civil ID: {masked}</p>
 											</div>
 										)}
 										{status === "expired" && (
 											<div className="result-box expired">
 												<p className="rb-title">Expired Ticket</p>
-												<p>Your Annual Ticket is no longer valid. Please check your ticket details or contact Oruma Events for assistance.</p>
+												<p>Your Ticket is no longer valid. Please check your ticket details or contact Oruma Events for assistance.</p>
 												<p className="rb-id">Civil ID: {masked}</p>
 											</div>
 										)}
 										{status === "none" && (
 											<div className="result-box none">
 												<p className="rb-title">No Ticket Found</p>
-												<p>We could not find an Annual Ticket matching the information entered. Please check the Civil ID number and try again.</p>
+												<p>We could not find an Ticket matching the information entered. Please check the Civil ID number and try again.</p>
 												<p className="rb-id">Civil ID: {masked}</p>
 											</div>
 										)}
@@ -281,15 +281,15 @@ export default function PricingPlan() {
 									<div className="badge-list">
 										<div className="badge-row">
 											<span className="badge-pill valid">Valid Ticket</span>
-											<p>Your Annual Ticket is active and valid until [validity date].</p>
+											<p>Your Ticket is active and valid until [validity date].</p>
 										</div>
 										<div className="badge-row">
 											<span className="badge-pill expired">Expired Ticket</span>
-											<p>Your Annual Ticket is no longer valid. Please check your ticket details or contact Oruma Events for assistance.</p>
+											<p>Your Ticket is no longer valid. Please check your ticket details or contact Oruma Events for assistance.</p>
 										</div>
 										<div className="badge-row">
 											<span className="badge-pill none">No Ticket Found</span>
-											<p>We could not find an Annual Ticket matching the information entered. Please check the Civil ID number and try again.</p>
+											<p>We could not find an Ticket matching the information entered. Please check the Civil ID number and try again.</p>
 										</div>
 										<div className="badge-row">
 											<span className="badge-pill invalid">Invalid Entry</span>

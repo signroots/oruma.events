@@ -62,7 +62,7 @@ export default function Popup() {
 					</div>
 					<div className="space50" />
 					<Link className="vl-btn2" href="/pricing-plan">
-						<span className="demo">Buy Annual Ticket</span>
+						<span className="demo">Buy Ticket</span>
 						<span className="arrow">
 							<i className="fa-solid fa-arrow-right" />
 						</span>

@@ -52,7 +52,7 @@ export default function Section2() {
 								</p>
 								<div className="space12" />
 								<p data-aos="fade-left" data-aos-duration={1000}>
-									Our Annual Ticket is one flagship programme within a much broader portfolio of event services.
+									Our Ticket is one flagship programme within a much broader portfolio of event services.
 								</p>
 								<div className="space32" />
 								<div className="btn-area1" data-aos="fade-left" data-aos-duration={1300}>
