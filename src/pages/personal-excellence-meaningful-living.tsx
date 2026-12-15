@@ -19,7 +19,7 @@ const programme = {
 	// fill these in when confirmed
 	date: "",
 	time: "",
-	venue: "",
+	platform: "Online",
 	speaker: {
 		name: "Dr. Alif Shukoor",
 		role: "Education Strategist · Curriculum Specialist · Arabic–English Translation & Communication Expert · Trainer",
@@ -111,9 +111,9 @@ export default function PersonalExcellence() {
 										<p className="info-value">{p.time || TBA}</p>
 									</div>
 									<div className="col-lg-3 col-md-6 info-item">
-										<p className="info-label">Venue</p>
-										<p className="info-value">{p.venue || TBA}</p>
-									</div>
+									<p className="info-label">Platform</p>
+									<p className="info-value">{p.platform}</p>
+								</div>
 								</div>
 							</div>
 							<p style={{ fontStyle: "italic", marginTop: 12 }}>

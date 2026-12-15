@@ -24,7 +24,7 @@ const programme = {
 	// fill these in when confirmed
 	date: "",
 	time: "",
-	venue: "",
+	platform: "Online",
 	speaker: {
 		name: "Dr. Amir Ahmed (Dr. Amir Ahmed Kanjarandy)",
 		role: "Pediatrics · Occupational Medicine · Diabetology",
@@ -124,10 +124,10 @@ export default function HealthyLifestyle() {
 										<p className="info-value">{p.time || TBA}</p>
 									</div>
 									<div className="col-lg-3 col-md-6 info-item">
-										<p className="info-label">Venue</p>
-										<p className="info-value">{p.venue || TBA}</p>
-									</div>
+									<p className="info-label">Platform</p>
+									<p className="info-value">{p.platform}</p>
 								</div>
+							</div>
 							</div>
 							<p style={{ fontStyle: "italic", marginTop: 12 }}>
 								The planned programme period is provided for advance information. Please check this page for the confirmed event date, time and venue.
