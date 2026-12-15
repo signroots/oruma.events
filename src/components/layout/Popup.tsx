@@ -47,7 +47,7 @@ export default function Popup() {
 					</div>
 					<div className="space32" />
 					<div className="heading2">
-						<h2>One Ticket. Four Programmes. One Year.</h2>
+						<h2>One Ticket. Five Programmes. One Year.</h2>
 						<div className="space8" />
 						<ul>
 							<li><img src="/assets/img/icons/check3.svg" alt="" />Healthy Lifestyle &amp; Family Wellbeing programmes</li>

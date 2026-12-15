@@ -90,11 +90,11 @@ export default function Section1() {
 							<div className="header-images">
 								
 								<div className="images-content-area" data-aos="fade-up" data-aos-duration={900}>
-									<h3>Annual Ticket</h3>
+									<h3>Ticket</h3>
 									<div className="space20" />
 									<Link href="/pricing-plan">KWD 2.500</Link>
 									<div className="space18" />
-									<Link href="/event">One ticket. Four programmes. One year.</Link>
+									<Link href="/event">One ticket. Five programmes. One year.</Link>
 									<div className="space16" />
 									<p>Healthy Lifestyle for Expatriates, Eid Ishal Evening, Onam Musical Evening and Family &amp; Mental Wellbeing.</p>
 								</div>
