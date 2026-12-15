@@ -5,7 +5,7 @@ const quickLinks = [
 	{ label: "Annual Ticket", href: "/pricing-plan" },
 	{ label: "About Us & Company Profile", href: "/about" },
 	{ label: "Contact Us", href: "/contact" },
-	{ label: "FAQ", href: "/faq" },
+
 ]
 
 const legalLinks = [

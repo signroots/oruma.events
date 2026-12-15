@@ -98,9 +98,7 @@ export default function Header1({ scroll, isMobileMenu, handleMobileMenu, isSear
 													))}
 												</ul>
 											</li>
-											<li>
-												<Link href="/faq">FAQ,s</Link>
-											</li>
+											
 											<li>
 												<Link href="/booking">Booking</Link>
 											</li>
