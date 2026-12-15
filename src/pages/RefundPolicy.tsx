@@ -315,7 +315,7 @@ export default function RefundPolicy() {
 										</div>
 										<p>
 											All refund requests must be submitted in writing to{" "}
-											<a href="mailto:support@orumaevents.com">support@orumaevents.com</a> with the subject line{" "}
+											<a href="mailto:support@oruma.events">support@oruma.events</a> with the subject line{" "}
 											<strong>Refund Request – Event Name</strong>. Please include:
 										</p>
 										<div className="space12" />
