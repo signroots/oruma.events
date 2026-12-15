@@ -304,9 +304,6 @@ export default function PricingPlan() {
 						</div>
 					</div>
 
-					{/*===== CTA AREA STARTS =======*/}
-					<Section9 />
-					{/*===== CTA AREA ENDS =======*/}
 				</div>
 			</Layout>
 		</>

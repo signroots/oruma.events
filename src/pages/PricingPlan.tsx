@@ -99,9 +99,7 @@ export default function PricingPlan() {
 					</div>
 					{/*===== PRICING AREA ENDS =======*/}
 				
-					{/*===== CTA AREA STARTS =======*/}
-						<Section9 />
-					{/*===== CTA AREA ENDS =======*/}
+					
 					{/*===== CTA AREA STARTS =======*/}
 					<div className="cta1-section-area d-lg-none d-block">
 						<div className="container">

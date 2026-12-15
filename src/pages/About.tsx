@@ -231,9 +231,7 @@ export default function About() {
 						</div>
 					</section>
 
-					{/*===== CTA AREA STARTS =======*/}
-					<Section9 />
-					{/*===== CTA AREA ENDS =======*/}
+				
 				</div>
 			</Layout>
 		</>

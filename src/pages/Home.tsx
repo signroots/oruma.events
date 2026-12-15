@@ -22,7 +22,7 @@ export default function Home() {
 				
 				<Section6 />
 				<Section8 />
-				<Section9 />
+				
 			</Layout>
 			
 			<Popup />

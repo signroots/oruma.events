@@ -206,8 +206,7 @@ export default function HealthyLifestyle() {
 						</div>
 					</div>
 
-					<Section9 />
-
+					
 					<div className="cta1-section-area d-lg-none d-block">
 						<div className="container">
 							<div className="row">
