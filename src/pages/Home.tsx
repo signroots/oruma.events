@@ -14,6 +14,7 @@ export default function Home() {
 	return (
 		<>
 			<Layout headerStyle={1} footerStyle={1}>
+				
 				<Section1 />
 				<Section2 />
 				<Section3 />

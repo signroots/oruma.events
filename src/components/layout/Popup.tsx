@@ -42,17 +42,22 @@ export default function Popup() {
 			<div id="popup" className="popup-overlay">
 				<div className="popup-content">
 					<span className="close-btn" id="close-popup">×</span>
-					<div className="popup-icon">
-						<img src="/assets/img/logo/logo1.png" alt="Oruma Events" style={{ height: 56, width: 'auto' }} />
-					</div>
+					{/*
+<div className="popup-icon">
+	<img src="/assets/img/logo/logo1.png" alt="Oruma Events" style={{ height: 56, width: 'auto' }} />
+</div>
+<div className="space32" />
+*/}
 					<div className="space32" />
 					<div className="heading2">
 						<h2>One Ticket. Five Programmes. One Year.</h2>
 						<div className="space8" />
 						<ul>
-							<li><img src="/assets/img/icons/check3.svg" alt="" />Healthy Lifestyle &amp; Family Wellbeing programmes</li>
-							<li><img src="/assets/img/icons/check3.svg" alt="" />Eid Ishal &amp; Onam Musical Evenings</li>
-							<li><img src="/assets/img/icons/check3.svg" alt="" />One Annual Ticket for only KWD 2.500</li>
+							<li><img src="/assets/img/icons/check3.svg" alt="" />Healthy Lifestyle for Expatriates</li>
+							<li><img src="/assets/img/icons/check3.svg" alt="" />Personal Excellence | Meaningful Living</li>
+							<li><img src="/assets/img/icons/check3.svg" alt="" />Smart Investments</li>
+							<li><img src="/assets/img/icons/check3.svg" alt="" />Family & Mental Wellbeing</li>
+							<li><img src="/assets/img/icons/check3.svg" alt="" />Art of Parenting</li>
 						</ul>
 					</div>
 					<div className="space50" />
