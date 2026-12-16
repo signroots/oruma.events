@@ -15,8 +15,8 @@ const updates = [
 		icon: "clock1",
 		label: "Announcements",
 		title: "Dates and venues announced separately",
-		href: "/faq",
-		button: "Read FAQ",
+		href: "/contact",
+		button: "Contact",
 	},
 	{
 		image: "/assets/img/all-images/programms/musical.jpg",
