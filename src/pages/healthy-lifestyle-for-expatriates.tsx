@@ -95,9 +95,7 @@ export default function HealthyLifestyle() {
 									<div className="heading1 text-center">
 										<h1>{p.title}</h1>
 										<div className="space20" />
-										<Link href="/">Home <i className="fa-solid fa-angle-right" /> </Link>
-										<Link href="/event">Events <i className="fa-solid fa-angle-right" /> </Link>
-										<span>{p.title}</span>
+										
 									</div>
 								</div>
 							</div>

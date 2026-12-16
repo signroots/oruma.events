@@ -4,71 +4,76 @@ import Link from "@/components/common/Link"
 const REFUND_EMAIL = "support@orumaevents.com"
 
 const highlights = [
-	{ icon: "fa-ticket", value: "Final sales", label: "Ticket sales are non-refundable, except in the situations outlined below" },
-	{ icon: "fa-rotate-left", value: "Full refund", label: "If an event is cancelled by Oruma Events" },
-	{ icon: "fa-clock", value: "7–14 days", label: "Working days to refund to the original payment method" },
+	{ icon: "fa-id-card", value: "KD 2.500", label: "Subscription covers access to the five (5) listed community events only" },
+	{ icon: "fa-ban", value: "Non-refundable", label: "Subscription fees and all event tickets are final in every case" },
+	{ icon: "fa-user-lock", value: "No transfers", label: "Tickets are issued to the named purchaser only" },
 ]
 
 const sections = [
 	{
-		no: "1",
-		icon: "fa-ticket",
-		title: "Ticket Sales",
+		no: "1.0",
+		icon: "fa-id-card",
+		title: "Subscription Policy",
 		body: [
-			"All ticket sales made through Oruma Events are final and non-refundable, except in the situations outlined below.",
+			"The subscription fee of KD 2.500 covers access to the five (5) listed community events only. Tickets for any event outside these five programmes are issued as event-based special tickets and are priced separately.",
 		],
 	},
 	{
-		no: "2",
+		no: "2.0",
+		icon: "fa-ticket",
+		title: "Ticket Sales and Non-Refundable Fees",
+		bullets: [
+			"The subscription fee of KD 2.500 applies to the five community-exclusive events. It is final and non-refundable.",
+			"All event-based special ticket sales made through Oruma Events are also final and non-refundable, in all circumstances.",
+		],
+	},
+	{
+		no: "3.0",
 		icon: "fa-calendar-xmark",
 		title: "Event Cancellation",
-		bullets: [
-			"If an event is cancelled by Oruma Events, ticket holders will be eligible for a full refund.",
-			"Refunds will be processed to the original method of payment within 7–14 working days.",
+		body: [
+			"If an event is cancelled by Oruma Events, no refund will be issued. All ticket and subscription payments are final and non-refundable in every case.",
 		],
 	},
 	{
-		no: "3",
+		no: "4.0",
 		icon: "fa-calendar-days",
 		title: "Event Postponement or Rescheduling",
 		bullets: [
-			"If an event is postponed or rescheduled, tickets will remain valid for the new date.",
-			"If the ticket holder is unable to attend the rescheduled event, a refund request must be submitted within 7 days of the rescheduling announcement.",
-			"Refund approval in such cases will be at the sole discretion of Oruma Events.",
+			"If an event is postponed or rescheduled, tickets remain valid for the new date.",
+			"If a ticket holder is unable to attend the rescheduled event, no refund will be issued.",
 		],
 	},
 	{
-		no: "4",
+		no: "5.0",
 		icon: "fa-user-xmark",
 		title: "No-Shows",
 		body: [
-			"Failure to attend the event for any reason, including personal emergencies, travel issues, or illness, will be treated as a no-show and no refund will be issued.",
+			"Failure to attend an event for any reason, including personal emergencies, travel issues, or illness, will be treated as a no-show. No refund will be issued.",
 		],
 	},
 	{
-		no: "5",
+		no: "6.0",
 		icon: "fa-cloud-bolt",
 		title: "Force Majeure",
 		body: [
-			"Oruma Events shall not be held responsible for cancellations or changes due to events beyond our control, including but not limited to natural disasters, government restrictions, strikes, pandemics, or technical failures. In such cases, refunds or credits will be determined on a case-by-case basis.",
+			"Oruma Events shall not be held responsible for cancellations or changes caused by circumstances beyond its reasonable control, including but not limited to natural disasters, government restrictions, strikes, pandemics, or technical failures. No refund or credit will be provided in such cases.",
 		],
 	},
 	{
-		no: "6",
+		no: "7.0",
 		icon: "fa-right-left",
 		title: "Ticket Transfers",
-		bullets: [
-			"Tickets may be transferable unless otherwise stated for a specific event.",
-			"Refunds will not be provided for transferred tickets.",
+		body: [
+			"Ticket transfers are not permitted. Tickets are issued to the named purchaser only and may not be transferred, resold, or assigned to any other person. No refund will be provided for any ticket that has been transferred.",
 		],
 	},
 	{
-		no: "7",
+		no: "8.0",
 		icon: "fa-clone",
 		title: "Incorrect or Duplicate Purchases",
-		bullets: [
-			"Refunds for duplicate or incorrect purchases may be considered if reported within 24 hours of purchase and before the event date.",
-			"Processing fees, if any, are non-refundable.",
+		body: [
+			"Refunds are not provided for duplicate or incorrect purchases. Please verify all details carefully before completing any purchase. Processing fees, if any, are non-refundable.",
 		],
 	},
 ]
@@ -195,7 +200,7 @@ const styles = `
 	border-radius: 50%;
 }
 
-/* request card (dark) */
+/* queries card (dark) */
 .policy-page .policy-card.dark {
 	background: var(--pp-green);
 	border-top-color: var(--pp-gold);
@@ -242,9 +247,9 @@ export default function RefundPolicy() {
 							<div className="row">
 								<div className="col-lg-8 m-auto">
 									<div className="heading1 text-center">
-										<h1>Refund Policy</h1>
+										<h1>Subscription &amp; Refund Policy</h1>
 										<div className="space20" />
-										<Link href="/">Home <i className="fa-solid fa-angle-right" /> <span>Refund Policy</span></Link>
+										
 									</div>
 								</div>
 							</div>
@@ -255,8 +260,9 @@ export default function RefundPolicy() {
 						<div className="container">
 							<div className="policy-intro text-center">
 								<p>
-									At Oruma Events, we strive to deliver high-quality event experiences. Please read our refund
-									policy carefully before purchasing tickets.
+									At Oruma Events, we are committed to delivering high-quality event experiences. Please read this
+									policy carefully before subscribing to our platform or purchasing tickets. By doing so, you
+									acknowledge and agree to the terms set out below.
 								</p>
 							</div>
 
@@ -301,23 +307,25 @@ export default function RefundPolicy() {
 									</div>
 								))}
 
-								{/* 8. How to request a refund */}
+								{/* 9.0 Purchase queries */}
 								<div className="col-lg-4 col-md-6">
 									<div className="policy-card dark">
 										<div className="policy-head">
 											<div className="policy-icon"><i className="fa-solid fa-envelope" /></div>
 											<div>
-												<span className="policy-no">8</span>
-												<h5>How to Request a Refund</h5>
+												<span className="policy-no">9.0</span>
+												<h5>Purchase Queries</h5>
 											</div>
 										</div>
-										<p>All refund requests must be submitted in writing via:</p>
+										<p>
+											Refunds are not available under any circumstances. For queries about a purchase, write to:
+										</p>
 										<div className="space12" />
 										<p className="contact-line">
 											<strong>Email:</strong> <a href={`mailto:${REFUND_EMAIL}`}>{REFUND_EMAIL}</a>
 										</p>
 										<p className="contact-line">
-											<strong>Subject Line:</strong> Refund Request – Event Name
+											<strong>Subject Line:</strong> Ticket Query – Event Name
 										</p>
 										<div className="space12" />
 										<p>Please include:</p>
@@ -326,7 +334,7 @@ export default function RefundPolicy() {
 											<li>Full name</li>
 											<li>Ticket order number</li>
 											<li>Event name and date</li>
-											<li>Reason for request</li>
+											<li>Details of your query</li>
 										</ul>
 									</div>
 								</div>
@@ -334,13 +342,14 @@ export default function RefundPolicy() {
 
 							<div className="space30" />
 
-							{/* 9. Policy acceptance */}
+							{/* Policy acceptance */}
 							<div className="accept-banner">
 								<div className="policy-icon"><i className="fa-solid fa-circle-check" /></div>
 								<div>
-									<h5>9. Policy Acceptance</h5>
+									<h5>10.0 Policy Acceptance</h5>
 									<p>
-										By purchasing a ticket from Oruma Events, you acknowledge and agree to this refund policy.
+										By purchasing a ticket or subscription from Oruma Events, you agree that all purchases are
+										final and non-refundable.
 									</p>
 								</div>
 							</div>

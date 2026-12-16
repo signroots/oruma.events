@@ -115,7 +115,7 @@ export default function About() {
 									<div className="heading1 text-center">
 										<h1>About Us</h1>
 										<div className="space20" />
-										<Link href="/">Home <i className="fa-solid fa-angle-right" /> <span>About Us</span></Link>
+										
 									</div>
 								</div>
 							</div>

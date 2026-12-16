@@ -60,7 +60,7 @@ export default function Contact() {
 									<div className="heading1 text-center">
 										<h1>Contact Us</h1>
 										<div className="space20" />
-										<Link href="/">Home <i className="fa-solid fa-angle-right" /> <span>Contact Us</span></Link>
+										 
 									</div>
 								</div>
 							</div>

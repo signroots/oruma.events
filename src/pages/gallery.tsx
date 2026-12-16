@@ -17,7 +17,7 @@ export default function Gallery() {
 									<div className="heading1 text-center">
 										<h1>Recent Memories</h1>
 										<div className="space20" />
-										<Link href="/">Home <i className="fa-solid fa-angle-right" /> <span>Recent Memories</span></Link>
+									
 									</div>
 								</div>
 							</div>

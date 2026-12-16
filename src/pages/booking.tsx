@@ -142,7 +142,7 @@ export default function PricingPlan() {
 									<div className="heading1 text-center">
 										<h1>Booking</h1>
 										<div className="space20" />
-										<Link href="/">Home <i className="fa-solid fa-angle-right" /> <span>Booking</span></Link>
+										
 									</div>
 								</div>
 							</div>
