@@ -98,11 +98,9 @@ export default function Section1() {
 								</h1>
 								<div className="space16" />
 								<p data-aos="fade-left" data-aos-duration={900}>
-									Welcome to Oruma Events, a community platform created to bring <br className="d-lg-block d-none" />
-									expatriate families and individuals together through meaningful <br className="d-lg-block d-none" />
-									programmes throughout the year.
-
-
+									Oruma National Company organises and manages events, <br className="d-lg-block d-none" />
+									exhibitions, conferences and entertainment ticketing in Kuwait, <br className="d-lg-block d-none" />
+									including our flagship Ticket programme.
 								</p>
 								<div className="space32" />
 								<div className="btn-area1" data-aos="fade-left" data-aos-duration={1100}>
