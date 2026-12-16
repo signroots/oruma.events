@@ -27399,3 +27399,9 @@ html {
 	color: #0f4c45 !important;
 }
 
+/* larger logo */
+.header-area.homepage1 .site-logo img {
+	height: 60px !important;
+	width: auto !important;
+	max-width: none !important;
+}
