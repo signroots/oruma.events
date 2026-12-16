@@ -14,7 +14,7 @@ const enquiryTypes = [
 ]
 
 // Replace these placeholders with the official details
-const EMAIL = "orumaevnt@gmail.com"
+const EMAIL = "support@oruma.events"
 const PHONE = "+1 123 456 7890"
 const LOCATION = "Kuwait"
 const HOURS = "10 Am-6 Pm"
