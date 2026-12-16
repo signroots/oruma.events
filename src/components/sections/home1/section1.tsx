@@ -67,11 +67,11 @@ export default function Section1() {
 					<div className="row">
 						<div className="col-lg-6">
 							<div className="hero1-header heading1">
-								<h5 data-aos="fade-left" data-aos-duration={800}><img src="/assets/img/icons/sub-logo1.svg" alt="" />Culture • Learning • Wellbeing • Togetherness</h5>
+								<h5 data-aos="fade-left" data-aos-duration={800}>EVENTS • EXHIBITIONS • CONFERENCES • TICKETING</h5>
 								<div className="space16" />
 								<h1 className="text-anime-style-3">
-									A Year of Culture, <br className="d-lg-block d-none" />
-									Learning and Togetherness
+									Professional Events &<br className="d-lg-block d-none" />  
+									Programmes
 								</h1>
 								<div className="space16" />
 								<p data-aos="fade-left" data-aos-duration={900}>

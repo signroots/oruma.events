@@ -29,11 +29,11 @@ const programme = {
 	time: "",
 	platform: "Online",
 	speaker: {
-		name: "To be announced",
-		role: "",
-		bio: "",
-		photo: "",
-	},
+	name: "Dr. Nahas Mala",
+	role: "Deputy Rector, Al Jamia Al Islamiya, Santapuram",
+	bio: "Islamic scholar, multilingual orator and educator from Kerala, India, specialising in Qur’anic studies, Arabic grammar and Islamic history. PhD, University of Calicut. Former National President, SIO of India and State President, Solidarity Youth Movement, Kerala.",
+	photo: "/assets/img/all-images/programms/dr-nahas-mala.jpg",
+},
 }
 
 const TBA = "To be announced"
