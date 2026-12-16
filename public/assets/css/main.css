@@ -27401,7 +27401,7 @@ html {
 
 /* larger logo */
 .header-area.homepage1 .site-logo img {
-	height: 60px !important;
+	height: 80px !important;
 	width: auto !important;
 	max-width: none !important;
 }
