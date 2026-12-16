@@ -27365,5 +27365,37 @@ html {
 .header-search-form-wrapper,
 .body-overlay { display: none !important; }
 
+/* black menu text */
+.header-area.homepage1 .main-menu > ul > li > a,
+.header-area.homepage1 .main-menu > ul > li > a i {
+	color: #000 !important;
+}
 
+/* hover and active */
+.header-area.homepage1 .main-menu > ul > li > a:hover,
+.header-area.homepage1 .main-menu > ul > li:hover > a {
+	color: #0f4c45 !important;
+}
+/* white header (normal and sticky) */
+.header-area.homepage1.header,
+.header-area.homepage1.header.sticky {
+	background: #fff !important;
+	box-shadow: 0 2px 14px rgba(0, 0, 0, .08);
+}
+
+/* dark menu text so it stays readable on white */
+.header-area.homepage1 .main-menu > ul > li > a {
+	color: #1d1a16 !important;
+}
+.header-area.homepage1 .main-menu > ul > li > a:hover {
+	color: #0f4c45 !important;
+}
+
+/* social icons */
+.header-area.homepage1 .btn-area ul li a {
+	color: #1d1a16 !important;
+}
+.header-area.homepage1 .btn-area ul li a:hover {
+	color: #0f4c45 !important;
+}
 
