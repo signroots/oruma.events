@@ -175,7 +175,7 @@ export default function PricingPlan() {
 										<div className="btn-area1">
 											<Link href="/booking" className="vl-btn1">Buy Ticket</Link>
 										</div>
-									</div>
+									</div><br></br>
 									<Link href="/refund-policy" className="tp-refund">Refund questions? See the Subscription &amp; Refund Policy →</Link>
 								</div>
 
