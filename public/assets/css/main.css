@@ -27405,3 +27405,24 @@ html {
 	width: auto !important;
 	max-width: none !important;
 }
+
+.cta1-main-boxarea {
+    display: none !important;
+}
+.mobile-header.mobile-haeder1 .dots-menu,
+.mobile-header.mobile-haeder1 .dots-menu i,
+.mobile-header.mobile-haeder1 .dots-menu svg,
+.mobile-header.mobile-haeder1 .dots-menu svg path,
+.mobile-header.mobile-haeder1 a,
+.mobile-header.mobile-haeder1 a i,
+.mobile-header.mobile-haeder1 a svg,
+.mobile-header.mobile-haeder1 a svg path {
+    color: #000 !important;
+    fill: #000 !important;
+    stroke: #000 !important;
+}
+.mobile-header.mobile-haeder1 {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    position: fixed;
+}
