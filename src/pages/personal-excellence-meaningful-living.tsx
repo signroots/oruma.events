@@ -6,7 +6,7 @@ const programme = {
 	title: "Personal Excellence | Meaningful Living",
 	period: "March – April",
 	image: "/assets/img/all-images/programms/personal-excellence.jpg",
-	intro: "Personal transformation, purposeful living and continuous growth.",
+	intro: "Personal transformation, purposeful living and continuous growth can help us lead more meaningful lives.",
 	about: "Personal transformation, purposeful living and continuous growth can help us lead more meaningful lives.",
 	heading: "The concept in brief",
 	list: [
