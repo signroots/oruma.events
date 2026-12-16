@@ -4,7 +4,7 @@ import Link from "@/components/common/Link"
 
 const programme = {
 	title: "Smart Investments",
-	period: "August – September",
+	period: "25th June 2027",
 	image: "/assets/img/all-images/programms/investments.jpg",
 	tagline: "Turn your savings into smart investments back home in Kerala.",
 	description:

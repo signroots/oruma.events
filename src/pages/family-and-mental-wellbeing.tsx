@@ -4,7 +4,7 @@ import Link from "@/components/common/Link"
 
 const programme = {
 	title: "Family & Mental Wellbeing",
-	period: "October – December",
+	period: "27th August 2027",
 	image: "/assets/img/all-images/programms/family.jpg",
 	focus: "50% 40%",
 	tagline: "Strong relationships and good mental wellbeing are important parts of a healthy family life.",

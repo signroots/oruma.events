@@ -4,7 +4,7 @@ import Link from "@/components/common/Link"
 
 const programme = {
 	title: "Personal Excellence | Meaningful Living",
-	period: "March – April",
+	period: "23rd April 2027",
 	image: "/assets/img/all-images/programms/personal-excellence.jpg",
 	intro: "Personal transformation, purposeful living and continuous growth can help us lead more meaningful lives.",
 	about: "Personal transformation, purposeful living and continuous growth can help us lead more meaningful lives.",

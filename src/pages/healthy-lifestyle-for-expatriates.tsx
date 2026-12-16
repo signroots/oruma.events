@@ -4,7 +4,7 @@ import Link from "@/components/common/Link"
 
 const programme = {
 	title: "Healthy Lifestyle for Expatriates",
-	period: "January – March",
+	period: "19th March 2027",
 	image: "/assets/img/all-images/programms/healthy.jpg",
 	tagline: "Practical, easy-to-understand guidance on everyday health and wellbeing.",
 	description:

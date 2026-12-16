@@ -3,32 +3,32 @@ import Link from "@/components/common/Link"
 const programmes = [
 	{
 		title: "Healthy Lifestyle for Expatriates",
-		period: "January – March",
+		period: "19th March 2027",
 		image: "/assets/img/all-images/programms/healthy.jpg",
 		text: "Practical, easy-to-understand guidance on everyday health and wellbeing.",
 	},
 	{
 		title: "Personal Excellence | Meaningful Living",
-		period: "March – April",
+		period: "23rd April 2027",
 		image: "/assets/img/all-images/programms/personal-excellence.jpg",
 		text: "Personal transformation, purposeful living and continuous growth.",
 	},
 	{
 		title: "Smart Investments",
-		period: "August – September",
+		period: "25th June 2027",
 		image: "/assets/img/all-images/programms/investments.jpg",
 		text: "Guidance on saving and investing in Kerala's projects, industries and start-ups.",
 	},
 	{
 		title: "Family & Mental Wellbeing",
-		period: "October – December",
+		period: "27th August 2027",
 		image: "/assets/img/all-images/programms/family.jpg",
 		focus: "50% 40%",
 		text: "Guidance on family relationships, communication and emotional wellbeing.",
 	},
 	{
 		title: "Art of Parenting",
-		period: "Date to be announced",
+		period: "29th October 2027",
 		image: "/assets/img/all-images/programms/parenting.jpg",
 		text: "Understanding children, guiding teenagers and strengthening family bonds.",
 	},

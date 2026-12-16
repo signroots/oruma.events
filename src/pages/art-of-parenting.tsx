@@ -4,7 +4,7 @@ import Link from "@/components/common/Link"
 
 const programme = {
 	title: "Art of Parenting",
-	period: "Date to be announced",
+	period: "29th October 2027",
 	image: "/assets/img/all-images/programms/parenting.jpg",
 	tagline: "“Connecting Hearts, Understanding Minds, Bridging Distances”",
 	description:
