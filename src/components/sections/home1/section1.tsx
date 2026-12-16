@@ -73,8 +73,8 @@ const styles = `
 
 const stats = [
 	{ value: "9", label: "Business activities" },
-	{ value: "1", label: "Annual Ticket" },
-	{ value: "5", label: "Annual programmes" },
+	{ value: "1", label: "Ticket" },
+	{ value: "5", label: "Programmes" },
 ]
 
 export default function Section1() {
@@ -98,9 +98,11 @@ export default function Section1() {
 								</h1>
 								<div className="space16" />
 								<p data-aos="fade-left" data-aos-duration={900}>
-									Oruma National Company organises and manages events, <br className="d-lg-block d-none" />
-									exhibitions, conferences and entertainment ticketing in Kuwait, <br className="d-lg-block d-none" />
-									including our flagship Annual Ticket programme.
+									Welcome to Oruma Events, a community platform created to bring <br className="d-lg-block d-none" />
+									expatriate families and individuals together through meaningful <br className="d-lg-block d-none" />
+									programmes throughout the year.
+
+
 								</p>
 								<div className="space32" />
 								<div className="btn-area1" data-aos="fade-left" data-aos-duration={1100}>
