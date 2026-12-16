@@ -130,21 +130,13 @@ export default function HealthyLifestyle() {
 							<div className="space40" />
 
 							{/* period / date / time / platform */}
-							<div className="detail-card">
+						<div className="detail-card info-card">
 								<div className="row">
-									<div className="col-lg-3 col-md-6 info-item">
+									<div className="col-md-6 info-item text-center text-md-start">
 										<p className="info-label">Planned programme period</p>
 										<p className="info-value">{p.period}</p>
 									</div>
-									<div className="col-lg-3 col-md-6 info-item">
-										<p className="info-label">Confirmed date</p>
-										<p className="info-value">{p.date || TBA}</p>
-									</div>
-									<div className="col-lg-3 col-md-6 info-item">
-										<p className="info-label">Time</p>
-										<p className="info-value">{p.time || TBA}</p>
-									</div>
-									<div className="col-lg-3 col-md-6 info-item">
+									<div className="col-md-6 info-item text-center text-md-end">
 										<p className="info-label">Platform</p>
 										<p className="info-value">{p.platform}</p>
 									</div>

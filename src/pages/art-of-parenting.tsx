@@ -24,19 +24,14 @@ const programme = {
 			text: "Understanding emotional changes, peer influence, independence and the need for supportive communication.",
 		},
 	],
-	// fill these in when confirmed
-	date: "",
-	time: "",
 	platform: "Online",
 	speaker: {
-	name: "Dr. Nahas Mala",
-	role: "Deputy Rector, Al Jamia Al Islamiya, Santapuram",
-	bio: "Islamic scholar, multilingual orator and educator from Kerala, India, specialising in Qur’anic studies, Arabic grammar and Islamic history. PhD, University of Calicut. Former National President, SIO of India and State President, Solidarity Youth Movement, Kerala.",
-	photo: "/assets/img/all-images/programms/dr-nahas-mala.jpg",
-},
+		name: "Dr. Nahas Mala",
+		role: "Deputy Rector, Al Jamia Al Islamiya, Santapuram",
+		bio: "Islamic scholar, multilingual orator and educator from Kerala, India, specialising in Qur’anic studies, Arabic grammar and Islamic history. PhD, University of Calicut. Former National President, SIO of India and State President, Solidarity Youth Movement, Kerala.",
+		photo: "/assets/img/all-images/programms/dr-nahas-mala.jpg",
+	},
 }
-
-const TBA = "To be announced"
 
 const styles = `
 .prog-detail .inner-page-header .heading1 span { color: #fff !important; }
@@ -47,6 +42,8 @@ const styles = `
 .prog-detail .info-label { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 4px; }
 .prog-detail .info-value { font-weight: 700; margin: 0; }
 .prog-detail .info-item { padding: 10px 0; }
+.prog-detail .info-card { padding-left: 60px; padding-right: 60px; }
+@media (max-width: 767px) { .prog-detail .info-card { padding-left: 24px; padding-right: 24px; } }
 .prog-detail .detail-list { list-style: none; padding: 0; margin: 0; }
 .prog-detail .detail-list li { display: block; margin-bottom: 14px; }
 .prog-detail .detail-list img { width: 20px; height: 20px; margin-right: 10px; vertical-align: middle; }
@@ -128,21 +125,13 @@ export default function ArtOfParenting() {
 
 							<div className="space40" />
 
-							<div className="detail-card">
+							<div className="detail-card info-card">
 								<div className="row">
-									<div className="col-lg-3 col-md-6 info-item">
+									<div className="col-md-6 info-item text-center text-md-start">
 										<p className="info-label">Planned programme period</p>
 										<p className="info-value">{p.period}</p>
 									</div>
-									<div className="col-lg-3 col-md-6 info-item">
-										<p className="info-label">Confirmed date</p>
-										<p className="info-value">{p.date || TBA}</p>
-									</div>
-									<div className="col-lg-3 col-md-6 info-item">
-										<p className="info-label">Time</p>
-										<p className="info-value">{p.time || TBA}</p>
-									</div>
-									<div className="col-lg-3 col-md-6 info-item">
+									<div className="col-md-6 info-item text-center text-md-end">
 										<p className="info-label">Platform</p>
 										<p className="info-value">{p.platform}</p>
 									</div>
@@ -188,9 +177,8 @@ export default function ArtOfParenting() {
 									<div className="detail-card">
 										<h5>Important Information</h5>
 										<p>
-											The date and speaker for this programme are yet to be announced. Programme arrangements
-											may be updated where necessary. Check this page for the latest date, time, platform and
-											entry arrangements.
+											Programme arrangements may be updated where necessary. Check this page for the latest
+											date, time, platform and entry arrangements.
 										</p>
 									</div>
 								</div>

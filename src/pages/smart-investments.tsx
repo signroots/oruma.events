@@ -19,9 +19,6 @@ const programme = {
 		"Planning long-term security for your family",
 	],
 	note: "This programme is for general education and awareness and is not financial advice. Please assess any investment carefully before committing funds.",
-	// fill these in when confirmed
-	date: "",
-	time: "",
 	platform: "Online",
 	speaker: {
 		name: "Dr. Nishad VM",
@@ -30,8 +27,6 @@ const programme = {
 		photo: "/assets/img/all-images/programms/dr-nishad-vm.jpg",
 	},
 }
-
-const TBA = "To be announced"
 
 const styles = `
 .prog-detail .inner-page-header .heading1 span { color: #fff !important; }
@@ -42,6 +37,8 @@ const styles = `
 .prog-detail .info-label { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 4px; }
 .prog-detail .info-value { font-weight: 700; margin: 0; }
 .prog-detail .info-item { padding: 10px 0; }
+.prog-detail .info-card { padding-left: 60px; padding-right: 60px; }
+@media (max-width: 767px) { .prog-detail .info-card { padding-left: 24px; padding-right: 24px; } }
 .prog-detail .detail-list { list-style: none; padding: 0; margin: 0; }
 .prog-detail .detail-list li { display: block; margin-bottom: 10px; }
 .prog-detail .detail-list img { width: 20px; height: 20px; margin-right: 10px; vertical-align: middle; }
@@ -123,21 +120,13 @@ export default function SmartInvestments() {
 
 							<div className="space40" />
 
-							<div className="detail-card">
+							<div className="detail-card info-card">
 								<div className="row">
-									<div className="col-lg-3 col-md-6 info-item">
+									<div className="col-md-6 info-item text-center text-md-start">
 										<p className="info-label">Planned programme period</p>
 										<p className="info-value">{p.period}</p>
 									</div>
-									<div className="col-lg-3 col-md-6 info-item">
-										<p className="info-label">Confirmed date</p>
-										<p className="info-value">{p.date || TBA}</p>
-									</div>
-									<div className="col-lg-3 col-md-6 info-item">
-										<p className="info-label">Time</p>
-										<p className="info-value">{p.time || TBA}</p>
-									</div>
-									<div className="col-lg-3 col-md-6 info-item">
+									<div className="col-md-6 info-item text-center text-md-end">
 										<p className="info-label">Platform</p>
 										<p className="info-value">{p.platform}</p>
 									</div>
