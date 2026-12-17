@@ -27430,3 +27430,34 @@ html {
 .memory-inner-section-area .memory3-boxarea .content-area {
 	display: none !important;
 }
+
+
+
+
+/* highlighted programme date */
+.prog-detail .info-card {
+	background: #fff;
+	border: 2px solid #FFBA00;
+	border-left-width: 8px;
+	box-shadow: none !important;
+	outline: none;
+}
+.prog-detail .info-card .info-label { color: #b27a00; }
+.prog-detail .info-card .date-highlight {
+	display: inline-block;
+	margin: 0;
+	padding: 8px 18px;
+	background: #FFBA00;
+	color: #1A1719;
+	border-radius: 999px;
+	font-size: 22px;
+	font-weight: 800;
+	box-shadow: none !important;
+	text-shadow: none;
+}
+.prog-detail .info-card .date-highlight img {
+	width: 22px; height: 22px; margin-right: 10px; vertical-align: -4px;
+}
+@media (max-width: 575px) {
+	.prog-detail .info-card .date-highlight { font-size: 18px; }
+}

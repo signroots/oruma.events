@@ -129,7 +129,10 @@ export default function ArtOfParenting() {
 								<div className="row">
 									<div className="col-md-6 info-item text-center text-md-start">
 										<p className="info-label">Programme Date</p>
-										<p className="info-value">{p.period}</p>
+										<p className="date-highlight">
+											<img src="/assets/img/icons/calender1.svg" alt="" />
+											{p.period}
+										</p>
 									</div>
 									<div className="col-md-6 info-item text-center text-md-end">
 										<p className="info-label">Platform</p>
