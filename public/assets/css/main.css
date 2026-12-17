@@ -27426,3 +27426,7 @@ html {
     background-color: #ffffff !important;
     position: fixed;
 }
+
+.memory-inner-section-area .memory3-boxarea .content-area {
+	display: none !important;
+}
