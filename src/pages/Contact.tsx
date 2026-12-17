@@ -15,9 +15,9 @@ const enquiryTypes = [
 
 // Replace these placeholders with the official details
 const EMAIL = "support@oruma.events"
-const PHONE = "+1 123 456 7890"
+const PHONE = "6566 3152"
 const LOCATION = "Kuwait"
-const HOURS = "10 Am-6 Pm"
+const HOURS = "10 Am-7 Pm"
 
 export default function Contact() {
 	const [form, setForm] = useState({ name: "", mobile: "", email: "", type: enquiryTypes[0], message: "" })
