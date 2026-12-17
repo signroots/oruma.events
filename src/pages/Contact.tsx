@@ -206,7 +206,7 @@ export default function Contact() {
 													<img src="/assets/img/icons/phn1.svg" alt="" />
 												</div>
 												<div className="text">
-													<h5>Telephone / WhatsApp</h5>
+													<h5>Mobile/WhatsApp</h5>
 													<div className="space14" />
 													<a href={`tel:${PHONE}`}>{PHONE}</a>
 												</div>
