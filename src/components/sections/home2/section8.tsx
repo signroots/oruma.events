@@ -42,10 +42,10 @@ export default function Section8() {
 										<img src="/assets/img/icons/phn2.svg" alt="" />
 									</div>
 									<div className="text">
-										<h4>Call/Message</h4>
-										<div className="space14" />
-										<Link href="/tel:+11234567890">+1 123 456 7890</Link>
-									</div>
+									<h4>Call/Message</h4>
+									<div className="space14" />
+									<Link href="tel:+96565663152">6566 3152</Link>
+								</div>
 								</div>
 								<div className="space30" />
 								<div className="contact-auhtor-box">

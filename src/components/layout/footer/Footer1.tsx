@@ -26,7 +26,7 @@ const socialLinks = [
 // TODO: fill in the official details (the PDF contact page still has placeholders)
 const CONTACT = {
 	email: "support@oruma.events",
-	phone: "+1 123 456 7890",
+	phone: "65663152",
 	location: "Kuwait",
 	hours: "10AM-7PM",
 }
