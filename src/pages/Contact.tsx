@@ -6,10 +6,11 @@ import Link from "@/components/common/Link"
 const enquiryTypes = [
 	"Ticket",
 	"Ticket Status",
-	"Healthy Lifestyle Programme",
-	"Eid Ishal Evening",
-	"Onam Musical Evening",
-	"Family & Mental Wellbeing Programme",
+	"Healthy Lifestyle for Expatriates",
+	"Personal Excellence | Meaningful Living",
+	"Smart Investments",
+	"Family & Mental Wellbeing",
+	"Art of Parenting",
 	"Other Enquiry",
 ]
 
