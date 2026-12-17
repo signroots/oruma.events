@@ -19,7 +19,7 @@ const faqs: FaqItem[] = [
 	},
 	{
 		q: "Are the months shown confirmed event dates?",
-		a: "No. The months shown are planned programme periods. Exact event dates, times and venues will be announced separately.",
+		a: "No. The months shown are Programme Dates. Exact event dates, times and venues will be announced separately.",
 	},
 	{
 		q: "How will I know the confirmed event date?",

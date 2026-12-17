@@ -170,7 +170,7 @@ export default function About() {
 				<div className="heading2">
 					<h5 data-aos="fade-right" data-aos-duration={800}>What We Do</h5>
 					<div className="space16" />
-					<h2 className="text-anime-style-3">From One Meeting to a Full Year</h2>
+					<h2 className="text-anime-style-3">Every Event. Every Detail. Everyone Matters.</h2>
 					<div className="space16" />
 					<p data-aos="fade-right" data-aos-duration={900}>
 						From a single meeting to a full-year programme, our work covers:

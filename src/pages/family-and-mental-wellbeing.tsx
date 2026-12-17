@@ -125,7 +125,7 @@ export default function FamilyMentalWellbeing() {
 							<div className="detail-card info-card">
 								<div className="row">
 									<div className="col-md-6 info-item text-center text-md-start">
-										<p className="info-label">Planned programme period</p>
+										<p className="info-label">Programme Date</p>
 										<p className="info-value">{p.period}</p>
 									</div>
 									<div className="col-md-6 info-item text-center text-md-end">
@@ -135,7 +135,7 @@ export default function FamilyMentalWellbeing() {
 								</div>
 							</div>
 							<p style={{ fontStyle: "italic", marginTop: 12 }}>
-								The planned programme period is provided for advance information. Please check this page for the confirmed event date, time and platform.
+								The Programme Date is provided for advance information. Please check this page for the confirmed event date, time and platform.
 							</p>
 
 							<div className="space30" />

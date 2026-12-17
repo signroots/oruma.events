@@ -131,7 +131,7 @@ export default function Event() {
 							<div className="row">
 								<div className="col-lg-8 m-auto">
 									<div className="event-header heading2 space-margin60 text-center">
-										<h5 data-aos="fade-left" data-aos-duration={800}>Planned programme periods</h5>
+										<h5 data-aos="fade-left" data-aos-duration={800}>Programme Dates</h5>
 										<div className="space16" />
 										<h2 className="text-anime-style-3">Our Programmes</h2>
 										<div className="space16" />
