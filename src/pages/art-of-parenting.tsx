@@ -177,7 +177,7 @@ export default function ArtOfParenting() {
 									<div className="detail-card">
 										<h5>Important Information</h5>
 										<p>
-											 Check this page for the latest
+											Programme arrangements may be updated where necessary. Check this page for the latest
 											date, time, platform and entry arrangements.
 										</p>
 									</div>
