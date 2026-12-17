@@ -17,8 +17,19 @@ const enquiryTypes = [
 // Replace these placeholders with the official details
 const EMAIL = "support@oruma.events"
 const PHONE = "6566 3152"
-const LOCATION = "Kuwait"
+const PHONE_HREF = "tel:+96565663152"
+const LOCATION = [
+	"Boubyan Complex",
+	"Floor 1 - Office No 25",
+	"Dhajeej, Block No 1",
+	"Building No 72, Kuwait.",
+]
 const HOURS = "10 Am-7 Pm"
+
+const styles = `
+.contact2-bg-section .contact-boxarea .text { text-align: left; }
+.contact2-bg-section .contact-boxarea .text a { display: block; text-align: left; }
+`
 
 export default function Contact() {
 	const [form, setForm] = useState({ name: "", mobile: "", email: "", type: enquiryTypes[0], message: "" })
@@ -52,6 +63,8 @@ export default function Contact() {
 
 	return (
 		<>
+			<style>{styles}</style>
+
 			<Layout headerStyle={1} footerStyle={1}>
 				<div>
 					<div className="inner-page-header" style={{ backgroundImage: 'url(/assets/img/bg/header-bg5.png)' }}>
@@ -61,7 +74,6 @@ export default function Contact() {
 									<div className="heading1 text-center">
 										<h1>Contact Us</h1>
 										<div className="space20" />
-										 
 									</div>
 								</div>
 							</div>
@@ -195,7 +207,11 @@ export default function Contact() {
 												<div className="text">
 													<h5>Location</h5>
 													<div className="space14" />
-													<Link href="/#">{LOCATION}</Link>
+													<Link href="/#" style={{ display: "block", textAlign: "left" }}>
+														{LOCATION.map((line) => (
+															<span key={line} style={{ display: "block", textAlign: "left" }}>{line}</span>
+														))}
+													</Link>
 												</div>
 											</div>
 										</div>
@@ -208,7 +224,7 @@ export default function Contact() {
 												<div className="text">
 													<h5>Mobile/WhatsApp</h5>
 													<div className="space14" />
-													<a href={`tel:${PHONE}`}>{PHONE}</a>
+													<a href={PHONE_HREF}>{PHONE}</a>
 												</div>
 											</div>
 											<div className="space18" />
@@ -229,15 +245,14 @@ export default function Contact() {
 						</div>
 						<div className="mapouter">
 							<div className="gmap_canvas">
-								{/* Map centred on Kuwait – replace the q= value with your exact address when you have it */}
-								<iframe src="https://www.google.com/maps?q=Kuwait&output=embed" width={600} height={450} style={{ border: 0 }} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+								<iframe src={`https://www.google.com/maps?q=${encodeURIComponent(LOCATION.join(", "))}&output=embed`} width={600} height={450} style={{ border: 0 }} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
 							</div>
 						</div>
 					</div>
 					<div className="space100 d-lg-block d-none" />
 					<div className="space50 d-lg-none d-block" />
 					{/*===== CONTACT DETAILS ENDS =======*/}
-					
+
 				</div>
 			</Layout>
 		</>

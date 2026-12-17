@@ -5,7 +5,6 @@ const quickLinks = [
 	{ label: "Ticket", href: "/pricing-plan" },
 	{ label: "About Us & Company Profile", href: "/about" },
 	{ label: "Contact Us", href: "/contact" },
-
 ]
 
 const legalLinks = [
@@ -26,8 +25,14 @@ const socialLinks = [
 // TODO: fill in the official details (the PDF contact page still has placeholders)
 const CONTACT = {
 	email: "support@oruma.events",
-	phone: "65663152",
-	location: "Kuwait",
+	phone: "6566 3152",
+	phoneHref: "tel:+96565663152",
+	location: [
+		"Boubyan Complex",
+		"Floor 1 - Office No 25",
+		"Dhajeej, Block No 1",
+		"Building No 72, Kuwait.",
+	],
 	hours: "10AM-7PM",
 }
 
@@ -92,13 +97,18 @@ export default function Footer1() {
 										</a>
 									</li>
 									<li>
-										<a href={`tel:${CONTACT.phone.replace(/[^\d+]/g, "")}`}>
+										<a href={CONTACT.phoneHref}>
 											<img src="/assets/img/icons/phn1.svg" alt="" />{CONTACT.phone}
 										</a>
 									</li>
 									<li>
 										<Link href="/contact">
-											<img src="/assets/img/icons/location1.svg" alt="" />{CONTACT.location}
+											<img src="/assets/img/icons/location1.svg" alt="" />
+											<span style={{ display: "inline-block", verticalAlign: "top" }}>
+												{CONTACT.location.map((line) => (
+													<span key={line} style={{ display: "block" }}>{line}</span>
+												))}
+											</span>
 										</Link>
 									</li>
 									<li>
