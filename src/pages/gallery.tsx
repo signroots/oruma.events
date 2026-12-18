@@ -20,8 +20,14 @@ const styles = `
 `
 
 const memories = [
-	"/assets/img/all-images/memory/img1.jpg",
-	"/assets/img/all-images/memory/img2.jpg",
+	"/assets/img/all-images/memory/_DSC0212.jpg",
+	"/assets/img/all-images/memory/_DSC0285.jpg",
+	"/assets/img/all-images/memory/_DSC0342.jpg",
+	"/assets/img/all-images/memory/_DSC0496.jpg",
+	"/assets/img/all-images/memory/_DSC0531.jpg",
+	"/assets/img/all-images/memory/_DSC0554.jpg",
+	"/assets/img/all-images/memory/yiconclave76.jpg",
+	
 	"/assets/img/all-images/memory/img3.jpg",
 	"/assets/img/all-images/memory/img4.jpg",
 	"/assets/img/all-images/memory/img5.jpg",
