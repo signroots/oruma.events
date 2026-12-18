@@ -31,7 +31,6 @@ const memories = [
 	"/assets/img/all-images/memory/img3.jpg",
 	"/assets/img/all-images/memory/img5.jpg",
 	"/assets/img/all-images/memory/img6.jpg",
-	"/assets/img/all-images/memory/img7.jpg",
 	"/assets/img/all-images/memory/img8.jpg",
 	"/assets/img/all-images/memory/img9.jpg",
 	"/assets/img/all-images/memory/img10.jpg",
