@@ -137,7 +137,7 @@ export default function About() {
 					<div className="sm reveal image-anime">
 						<img src="/assets/img/all-images/about/about2.jpg" alt="" />
 					</div>
-					<Link href="/pricing-plan" className="oruma-badge">Join an event</Link>
+					<Link href="/contact" className="oruma-badge">Join an event</Link>
 				</div>
 			</div>
 			<div className="col-lg-6">
