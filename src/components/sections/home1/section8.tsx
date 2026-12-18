@@ -3,7 +3,7 @@ import Link from "@/components/common/Link"
 // Content comes from the FAQ in the Oruma Events draft – no news items are invented.
 const updates = [
 	{
-		image: "/assets/img/all-images/memory/home-b.jpg",
+		image:  "/assets/img/all-images/memory/home-b.jpg",
 		icon: "calender1",
 		label: "Event dates",
 		title: "Are the months confirmed event dates?",
