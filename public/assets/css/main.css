@@ -27461,3 +27461,18 @@ html {
 @media (max-width: 575px) {
 	.prog-detail .info-card .date-highlight { font-size: 18px; }
 }
+
+
+
+.inner-page-header {
+    padding-top: 180px !important;
+    padding-bottom: 80px !important;
+}
+
+.inner-page-header .heading1 h1 {
+    margin: 0;
+}
+
+.inner-page-header .space20 {
+    display: none;
+}
