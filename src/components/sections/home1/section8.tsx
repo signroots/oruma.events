@@ -3,7 +3,7 @@ import Link from "@/components/common/Link"
 // Content comes from the FAQ in the Oruma Events draft – no news items are invented.
 const updates = [
 	{
-		image: "/assets/img/all-images/programms/healthy.jpg",
+		image: "/assets/img/all-images/memory/_DSC0334.JPG",
 		icon: "calender1",
 		label: "Event dates",
 		title: "Are the months confirmed event dates?",
@@ -11,7 +11,7 @@ const updates = [
 		button: "View Programmes",
 	},
 	{
-		image: "/assets/img/all-images/memory/memory-img12.png",
+		image: "/assets/img/all-images/memory/_DSC0496.webp",
 		icon: "clock1",
 		label: "Announcements",
 		title: "Dates and venues announced separately",
@@ -19,7 +19,7 @@ const updates = [
 		button: "Contact",
 	},
 	{
-		image: "/assets/img/all-images/programms/musical.jpg",
+		image: "/assets/img/all-images/memory/img4.webp",
 		icon: "check2",
 		label: "Your ticket",
 		title: "How to check your Ticket",
