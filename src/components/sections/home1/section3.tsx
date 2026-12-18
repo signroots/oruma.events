@@ -5,24 +5,28 @@ const programmes = [
 		title: "Healthy Lifestyle for Expatriates",
 		period: "19th March 2027",
 		image: "/assets/img/all-images/programms/healthy.jpg",
+		href: "/event/healthy-lifestyle-for-expatriates",
 		text: "Practical, easy-to-understand guidance on everyday health and wellbeing.",
 	},
 	{
 		title: "Personal Excellence | Meaningful Living",
 		period: "23rd April 2027",
 		image: "/assets/img/all-images/programms/personal-excellence.jpg",
+		href: "/event/personal-excellence-meaningful-living",
 		text: "Personal transformation, purposeful living and continuous growth.",
 	},
 	{
 		title: "Smart Investments",
 		period: "25th June 2027",
 		image: "/assets/img/all-images/programms/investments.jpg",
+		href: "/event/smart-investments",
 		text: "Guidance on saving and investing in Kerala's projects, industries and start-ups.",
 	},
 	{
 		title: "Family & Mental Wellbeing",
 		period: "27th August 2027",
 		image: "/assets/img/all-images/programms/family.jpg",
+		href: "/event/family-and-mental-wellbeing",
 		focus: "50% 40%",
 		text: "Guidance on family relationships, communication and emotional wellbeing.",
 	},
@@ -30,6 +34,7 @@ const programmes = [
 		title: "Art of Parenting",
 		period: "29th October 2027",
 		image: "/assets/img/all-images/programms/parenting.jpg",
+		href: "/event/art-of-parenting",
 		text: "Understanding children, guiding teenagers and strengthening family bonds.",
 	},
 ]
@@ -137,15 +142,15 @@ export default function Section3() {
 													<div className="content-area">
 														<ul>
 															<li>
-																<Link href="/event"><img src="/assets/img/icons/calender1.svg" alt="" /> {p.period}</Link>
+																<Link href={p.href}><img src="/assets/img/icons/calender1.svg" alt="" /> {p.period}</Link>
 															</li>
 														</ul>
-														<Link href="/event" className="head">{p.title}</Link>
+														<Link href={p.href} className="head">{p.title}</Link>
 														<div className="space16" />
 														<p>{p.text}</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/event" className="vl-btn1">View Programme Details</Link>
+															<Link href={p.href} className="vl-btn1">View Programme Details</Link>
 														</div>
 													</div>
 												</div>

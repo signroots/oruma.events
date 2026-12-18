@@ -27476,3 +27476,15 @@ html {
 .inner-page-header .space20 {
     display: none;
 }
+
+/* tighter line spacing for the hero description */
+.hero1-section-area .hero1-header p.hero1-desc { line-height: 1.2 !important; margin-bottom: 0; }
+@media (min-width: 1700px) {
+	.hero1-section-area .hero1-header p.hero1-desc { line-height: 1.2 !important; }
+}
+@media (min-width: 2000px) {
+	.hero1-section-area .hero1-header p.hero1-desc { line-height: 1.2 !important; }
+}
+@media (min-width: 2500px) {
+	.hero1-section-area .hero1-header p.hero1-desc { line-height: 1.2 !important; }
+}
