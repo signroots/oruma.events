@@ -72,61 +72,25 @@ export default function Section6() {
 									<div className="img1 image-anime">
 										<img src="/assets/img/all-images/memory/_DSC0212.webp" alt="" />
 									</div>
-									<div className="content-area">
-										<img src="/assets/img/icons/logo1.svg" alt="" className="logo1 keyframe5" />
-										<div className="arrow">
-											<Link href="/gallery"><i className="fa-solid fa-arrow-right" /></Link>
-										</div>
-										<div className="space18" />
-										<p>Event </p>
-										<div className="space12" />
-										<Link href="/gallery">Family & Mental Wellbeing</Link>
-									</div>
+									
 								</SwiperSlide>
 								<SwiperSlide className="memory-boxarea">
 									<div className="img1 image-anime">
 										<img src="/assets/img/all-images/memory/_DSC0285.webp" alt="" />
 									</div>
-									<div className="content-area">
-										<img src="/assets/img/icons/logo1.svg" alt="" className="logo1 keyframe5" />
-										<div className="arrow">
-											<Link href="/gallery"><i className="fa-solid fa-arrow-right" /></Link>
-										</div>
-										<div className="space18" />
-										<p>Event</p>
-										<div className="space12" />
-										<Link href="/gallery">Musical Evening</Link>
-									</div>
+									
 								</SwiperSlide>
 								<SwiperSlide className="memory-boxarea">
 									<div className="img1 image-anime">
 										<img src="/assets/img/all-images/memory/_DSC0554.webp" alt="" />
 									</div>
-									<div className="content-area">
-										<img src="/assets/img/icons/logo1.svg" alt="" className="logo1 keyframe5" />
-										<div className="arrow">
-											<Link href="/gallery"><i className="fa-solid fa-arrow-right" /></Link>
-										</div>
-										<div className="space18" />
-										<p>Event </p>
-										<div className="space12" />
-										<Link href="/gallery">Event Conferences</Link>
-									</div>
+									
 								</SwiperSlide>
 								<SwiperSlide className="memory-boxarea">
 									<div className="img1 image-anime">
 										<img src="/assets/img/all-images/memory/_DSC0342.webp" alt="" />
 									</div>
-									<div className="content-area">
-										<img src="/assets/img/icons/logo1.svg" alt="" className="logo1 keyframe5" />
-										<div className="arrow">
-											<Link href="/gallery"><i className="fa-solid fa-arrow-right" /></Link>
-										</div>
-										<div className="space18" />
-										<p>Event</p>
-										<div className="space12" />
-										<Link href="/gallery">Eid Ishal Evening</Link>
-									</div>
+									
 								</SwiperSlide>
 							</Swiper>
 													
