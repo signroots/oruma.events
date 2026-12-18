@@ -28,7 +28,7 @@ const memories = [
 	"/assets/img/all-images/memory/_DSC0554.webp",
 	"/assets/img/all-images/memory/yiconclave76.webp",
 	
-	"/assets/img/all-images/memory/img3.jpg",
+	"/assets/img/all-images/memory/img3.webp",
 	"/assets/img/all-images/memory/img5.jpg",
 	"/assets/img/all-images/memory/img6.jpg",
 	"/assets/img/all-images/memory/img8.jpg",
