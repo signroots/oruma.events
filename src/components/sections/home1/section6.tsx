@@ -70,7 +70,7 @@ export default function Section6() {
 							<Swiper {...swiperOptions} className=" owl-carousel">
 								<SwiperSlide className="memory-boxarea">
 									<div className="img1 image-anime">
-										<img src="/assets/img/all-images/memory/memory-img5.png" alt="" />
+										<img src="/assets/img/all-images/memory/_DSC0212.webp" alt="" />
 									</div>
 									<div className="content-area">
 										<img src="/assets/img/icons/logo1.svg" alt="" className="logo1 keyframe5" />
@@ -85,7 +85,7 @@ export default function Section6() {
 								</SwiperSlide>
 								<SwiperSlide className="memory-boxarea">
 									<div className="img1 image-anime">
-										<img src="/assets/img/all-images/memory/memory-img2.png" alt="" />
+										<img src="/assets/img/all-images/memory/_DSC0285.webp" alt="" />
 									</div>
 									<div className="content-area">
 										<img src="/assets/img/icons/logo1.svg" alt="" className="logo1 keyframe5" />
@@ -100,7 +100,7 @@ export default function Section6() {
 								</SwiperSlide>
 								<SwiperSlide className="memory-boxarea">
 									<div className="img1 image-anime">
-										<img src="/assets/img/all-images/memory/memory-img20.png" alt="" />
+										<img src="/assets/img/all-images/memory/_DSC0554.webp" alt="" />
 									</div>
 									<div className="content-area">
 										<img src="/assets/img/icons/logo1.svg" alt="" className="logo1 keyframe5" />
@@ -115,7 +115,7 @@ export default function Section6() {
 								</SwiperSlide>
 								<SwiperSlide className="memory-boxarea">
 									<div className="img1 image-anime">
-										<img src="/assets/img/all-images/memory/memory-img1.png" alt="" />
+										<img src="/assets/img/all-images/memory/_DSC0342.webp" alt="" />
 									</div>
 									<div className="content-area">
 										<img src="/assets/img/icons/logo1.svg" alt="" className="logo1 keyframe5" />
