@@ -36,7 +36,7 @@ export default function Section2() {
 								<div className="sm">
 									<img src="/assets/img/all-images/about/about-img3.jpg" alt="" />
 								</div>
-								<Link href="/contact" className="oruma-badge">Join an event</Link>
+								<Link href="https://booking.oruma.events/" className="oruma-badge">Join an event</Link>
 							</div>
 						</div>
 						<div className="col-lg-6">

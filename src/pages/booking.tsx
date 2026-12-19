@@ -173,7 +173,7 @@ export default function PricingPlan() {
 											))}
 										</ul>
 										<div className="btn-area1">
-											<Link href="/booking" className="vl-btn1">Buy Ticket</Link>
+											<Link href="https://booking.oruma.events/" className="vl-btn1">Buy Ticket</Link>
 										</div>
 									</div><br></br>
 									<Link href="/refund-policy" className="tp-refund">Refund questions? See the Subscription &amp; Refund Policy →</Link>
