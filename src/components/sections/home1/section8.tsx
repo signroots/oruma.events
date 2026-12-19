@@ -23,7 +23,7 @@ const updates = [
 		icon: "check2",
 		label: "Your ticket",
 		title: "How to check your Ticket",
-		href: "/faq",
+		href: "https://booking.oruma.events/",
 		button: "Learn More",
 	},
 ]
