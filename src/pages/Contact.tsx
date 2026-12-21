@@ -35,7 +35,14 @@ const styles = `
 
 export default function Contact() {
 	// `website` is a hidden spam-trap field; real visitors never fill it
-	const [form, setForm] = useState({ name: "", mobile: "", email: "", type: enquiryTypes[0], message: "", website: "" })
+	const [form, setForm] = useState({
+    name: "",
+    mobile: "",
+    email: "",
+    type: enquiryTypes[0],
+    message: "",
+    website: ""
+})
 	const [errors, setErrors] = useState<Record<string, string>>({})
 	const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle")
 	const [serverError, setServerError] = useState("")
@@ -127,16 +134,24 @@ export default function Contact() {
 										) : (
 											<form onSubmit={handleSubmit} noValidate>
 												{/* spam trap: hidden from people, bots tend to fill it */}
-												<input
-													type="text"
-													name="website"
-													value={form.website}
-													onChange={(e) => set("website", e.target.value)}
-													tabIndex={-1}
-													autoComplete="off"
-													aria-hidden="true"
-													style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }}
-												/>
+											<input
+												type="text"
+												name="company_website"
+												value={form.website}
+												onChange={(e) => set("website", e.target.value)}
+												tabIndex={-1}
+												autoComplete="new-password"
+												aria-hidden="true"
+												style={{
+													position: "fixed",
+													left: "-10000px",
+													top: "-10000px",
+													width: "1px",
+													height: "1px",
+													opacity: 0,
+													pointerEvents: "none"
+												}}
+											/>
 												<h3 className="text-anime-style-3">We&apos;re Here to Help</h3>
 												<div className="space8" />
 												<p>
@@ -161,7 +176,15 @@ export default function Contact() {
 													<div className="col-lg-6 col-md-6">
 														<div className="input-area">
 															<label htmlFor="c-email" style={label}>Email Address</label>
-															<input id="c-email" type="email" placeholder="Enter your email address" value={form.email} onChange={(e) => set("email", e.target.value)} />
+															<input
+															id="c-email"
+															name="email"
+															type="email"
+															autoComplete="email"
+															placeholder="Enter your email address"
+															value={form.email}
+															onChange={(e) => set("email", e.target.value)}
+														/>
 															{errors.email && <small style={error}>{errors.email}</small>}
 														</div>
 													</div>
