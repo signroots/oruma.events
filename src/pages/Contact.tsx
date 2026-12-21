@@ -2,8 +2,8 @@ import { useState } from "react"
 import Layout from "@/components/layout/Layout"
 import Link from "@/components/common/Link"
 
-// address of the contact API on Render (set VITE_API_URL in Vercel and in a local .env.local)
-const API_URL = import.meta.env.VITE_API_URL as string | undefined
+// Render backend API URL
+const API_URL = "https://oruma-events.onrender.com"
 
 const enquiryTypes = [
 	"Ticket",
