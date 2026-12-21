@@ -2,6 +2,8 @@ import { useState } from "react"
 import Layout from "@/components/layout/Layout"
 import Link from "@/components/common/Link"
 
+// address of the contact API on Render (set VITE_API_URL in Vercel and in a local .env.local)
+const API_URL = import.meta.env.VITE_API_URL as string | undefined
 
 const enquiryTypes = [
 	"Ticket",
@@ -32,9 +34,11 @@ const styles = `
 `
 
 export default function Contact() {
-	const [form, setForm] = useState({ name: "", mobile: "", email: "", type: enquiryTypes[0], message: "" })
+	// `website` is a hidden spam-trap field; real visitors never fill it
+	const [form, setForm] = useState({ name: "", mobile: "", email: "", type: enquiryTypes[0], message: "", website: "" })
 	const [errors, setErrors] = useState<Record<string, string>>({})
 	const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle")
+	const [serverError, setServerError] = useState("")
 	const set = (key: string, value: string) => setForm((f) => ({ ...f, [key]: value }))
 
 	const handleSubmit = async (e: React.FormEvent) => {
@@ -46,13 +50,37 @@ export default function Contact() {
 		if (!form.message.trim()) err.message = "Please tell us how we can help."
 		setErrors(err)
 		if (Object.keys(err).length) return
+
+		if (!API_URL) {
+			setServerError("The contact service is not set up yet.")
+			setStatus("error")
+			return
+		}
+
 		setStatus("sending")
+		setServerError("")
+		const controller = new AbortController()
+		// a sleeping free Render service can take about a minute to wake up
+		const timer = setTimeout(() => controller.abort(), 70000)
 		try {
-			// TODO: send `form` (name, mobile, email, type, message) to your backend / email service here
-			await new Promise((r) => setTimeout(r, 500))
+			const res = await fetch(`${API_URL}/api/contact`, {
+				method: "POST",
+				headers: { "Content-Type": "application/json" },
+				body: JSON.stringify(form),
+				signal: controller.signal,
+			})
+			const data = await res.json().catch(() => ({}))
+			if (!res.ok) {
+				setServerError(data.error || "We could not send your enquiry. Please try again.")
+				setStatus("error")
+				return
+			}
 			setStatus("sent")
 		} catch {
+			setServerError("We could not reach the server. Please try again in a moment.")
 			setStatus("error")
+		} finally {
+			clearTimeout(timer)
 		}
 	}
 
@@ -73,7 +101,6 @@ export default function Contact() {
 								<div className="col-lg-6 m-auto">
 									<div className="heading1 text-center">
 										<h1>Contact Us</h1>
-										<div className="space20" />
 									</div>
 								</div>
 							</div>
@@ -99,8 +126,23 @@ export default function Contact() {
 											</>
 										) : (
 											<form onSubmit={handleSubmit} noValidate>
+												{/* spam trap: hidden from people, bots tend to fill it */}
+												<input
+													type="text"
+													name="website"
+													value={form.website}
+													onChange={(e) => set("website", e.target.value)}
+													tabIndex={-1}
+													autoComplete="off"
+													aria-hidden="true"
+													style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }}
+												/>
 												<h3 className="text-anime-style-3">We&apos;re Here to Help</h3>
 												<div className="space8" />
+												<p>
+													Have a question about a Ticket, programme, registration or event? Contact the Oruma
+													Events team and we will be happy to assist.
+												</p>
 												<div className="row">
 													<div className="col-lg-12">
 														<div className="input-area">
@@ -162,7 +204,7 @@ export default function Contact() {
 													</div>
 													<div className="col-lg-12">
 														<div className="space24" />
-														{status === "error" && <small style={error}>We could not send your enquiry. Please try again.</small>}
+														{status === "error" && <small style={error}>{serverError}</small>}
 														<div className="input-area text-end">
 															<button type="submit" className="vl-btn1" disabled={status === "sending"}>
 																{status === "sending" ? "Sending…" : "Send Enquiry"}
