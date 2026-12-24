@@ -100,7 +100,7 @@ export default function Section1() {
 								<div className="images-content-area" data-aos="fade-up" data-aos-duration={900}>
 									<h3>Ticket</h3>
 									<div className="space20" />
-									<Link href="/pricing-plan">KWD 2.500</Link>
+									<Link href="https://booking.oruma.events/">KWD 2.500</Link>
 									<div className="space18" />
 									<Link href="/event">One ticket. Five programmes.</Link>
 									<div className="space16" />

@@ -37,7 +37,7 @@ export default function Footer10() {
 									<li><Link href="/about">About Us</Link></li>
 									<li><Link href="/blog">Our Blogs</Link></li>
 									<li><Link href="/event">Event Listing</Link></li>
-									<li><Link href="/pricing-plan">Pricing Plan</Link></li>
+									<li><Link href="https://booking.oruma.events/">Pricing Plan</Link></li>
 									<li><Link href="/contact">Contact Us</Link></li>
 								</ul>
 							</div>

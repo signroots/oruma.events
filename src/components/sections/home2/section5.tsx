@@ -103,7 +103,7 @@ export default function Section5() {
 																</div>
 																<div className="space24" />
 																<div className="btn-area1">
-																	<Link href="/pricing-plan" className="vl-btn2"><span className="demo">purchase ticket now</span><span className="arrow"><i className="fa-solid fa-arrow-right" /></span></Link>
+																	<Link href="https://booking.oruma.events/" className="vl-btn2"><span className="demo">purchase ticket now</span><span className="arrow"><i className="fa-solid fa-arrow-right" /></span></Link>
 																</div>
 															</div>
 														</div>
@@ -159,7 +159,7 @@ export default function Section5() {
 																</div>
 																<div className="space24" />
 																<div className="btn-area1">
-																	<Link href="/pricing-plan" className="vl-btn2"><span className="demo">purchase ticket now</span><span className="arrow"><i className="fa-solid fa-arrow-right" /></span></Link>
+																	<Link href="https://booking.oruma.events/" className="vl-btn2"><span className="demo">purchase ticket now</span><span className="arrow"><i className="fa-solid fa-arrow-right" /></span></Link>
 																</div>
 															</div>
 														</div>
@@ -215,7 +215,7 @@ export default function Section5() {
 																</div>
 																<div className="space24" />
 																<div className="btn-area1">
-																	<Link href="/pricing-plan" className="vl-btn2"><span className="demo">purchase ticket now</span><span className="arrow"><i className="fa-solid fa-arrow-right" /></span></Link>
+																	<Link href="https://booking.oruma.events/" className="vl-btn2"><span className="demo">purchase ticket now</span><span className="arrow"><i className="fa-solid fa-arrow-right" /></span></Link>
 																</div>
 															</div>
 														</div>
@@ -274,7 +274,7 @@ export default function Section5() {
 																</div>
 																<div className="space24" />
 																<div className="btn-area1">
-																	<Link href="/pricing-plan" className="vl-btn2"><span className="demo">purchase ticket now</span><span className="arrow"><i className="fa-solid fa-arrow-right" /></span></Link>
+																	<Link href="https://booking.oruma.events/" className="vl-btn2"><span className="demo">purchase ticket now</span><span className="arrow"><i className="fa-solid fa-arrow-right" /></span></Link>
 																</div>
 															</div>
 														</div>
@@ -330,7 +330,7 @@ export default function Section5() {
 																</div>
 																<div className="space24" />
 																<div className="btn-area1">
-																	<Link href="/pricing-plan" className="vl-btn2"><span className="demo">purchase ticket now</span><span className="arrow"><i className="fa-solid fa-arrow-right" /></span></Link>
+																	<Link href="https://booking.oruma.events/" className="vl-btn2"><span className="demo">purchase ticket now</span><span className="arrow"><i className="fa-solid fa-arrow-right" /></span></Link>
 																</div>
 															</div>
 														</div>
@@ -386,7 +386,7 @@ export default function Section5() {
 																</div>
 																<div className="space24" />
 																<div className="btn-area1">
-																	<Link href="/pricing-plan" className="vl-btn2"><span className="demo">purchase ticket now</span><span className="arrow"><i className="fa-solid fa-arrow-right" /></span></Link>
+																	<Link href="https://booking.oruma.events/" className="vl-btn2"><span className="demo">purchase ticket now</span><span className="arrow"><i className="fa-solid fa-arrow-right" /></span></Link>
 																</div>
 															</div>
 														</div>
@@ -445,7 +445,7 @@ export default function Section5() {
 																</div>
 																<div className="space24" />
 																<div className="btn-area1">
-																	<Link href="/pricing-plan" className="vl-btn2"><span className="demo">purchase ticket now</span><span className="arrow"><i className="fa-solid fa-arrow-right" /></span></Link>
+																	<Link href="https://booking.oruma.events/" className="vl-btn2"><span className="demo">purchase ticket now</span><span className="arrow"><i className="fa-solid fa-arrow-right" /></span></Link>
 																</div>
 															</div>
 														</div>
@@ -501,7 +501,7 @@ export default function Section5() {
 																</div>
 																<div className="space24" />
 																<div className="btn-area1">
-																	<Link href="/pricing-plan" className="vl-btn2"><span className="demo">purchase ticket now</span><span className="arrow"><i className="fa-solid fa-arrow-right" /></span></Link>
+																	<Link href="https://booking.oruma.events/" className="vl-btn2"><span className="demo">purchase ticket now</span><span className="arrow"><i className="fa-solid fa-arrow-right" /></span></Link>
 																</div>
 															</div>
 														</div>
@@ -557,7 +557,7 @@ export default function Section5() {
 																</div>
 																<div className="space24" />
 																<div className="btn-area1">
-																	<Link href="/pricing-plan" className="vl-btn2"><span className="demo">purchase ticket now</span><span className="arrow"><i className="fa-solid fa-arrow-right" /></span></Link>
+																	<Link href="https://booking.oruma.events/" className="vl-btn2"><span className="demo">purchase ticket now</span><span className="arrow"><i className="fa-solid fa-arrow-right" /></span></Link>
 																</div>
 															</div>
 														</div>

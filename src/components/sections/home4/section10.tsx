@@ -14,7 +14,7 @@ export default function Section10() {
 								<div className="timer-btn-area">
 								<Countdown />
 									<div className="btn-area1">
-										<Link className="vl-btn4" href="/pricing-plan"><span className="demo">Buy A Ticket</span></Link>
+										<Link className="vl-btn4" href="https://booking.oruma.events/"><span className="demo">Buy A Ticket</span></Link>
 									</div>
 								</div>
 								<ul>

@@ -43,7 +43,7 @@ export default function Section4() {
 											</ul>
 											<div className="space32" />
 											<div className="btn-area1">
-												<Link href="/pricing-plan" className="vl-btn10">Buy Tickets Now <img src="/assets/img/icons/arrow2.svg" alt="" /></Link>
+												<Link href="https://booking.oruma.events/" className="vl-btn10">Buy Tickets Now <img src="/assets/img/icons/arrow2.svg" alt="" /></Link>
 											</div>
 										</div>
 									</div>
@@ -75,7 +75,7 @@ export default function Section4() {
 											</ul>
 											<div className="space32" />
 											<div className="btn-area1">
-												<Link href="/pricing-plan" className="vl-btn10">Buy Tickets Now <img src="/assets/img/icons/arrow2.svg" alt="" /></Link>
+												<Link href="https://booking.oruma.events/" className="vl-btn10">Buy Tickets Now <img src="/assets/img/icons/arrow2.svg" alt="" /></Link>
 											</div>
 										</div>
 									</div>
@@ -107,7 +107,7 @@ export default function Section4() {
 											</ul>
 											<div className="space32" />
 											<div className="btn-area1">
-												<Link href="/pricing-plan" className="vl-btn10">Buy Tickets Now <img src="/assets/img/icons/arrow2.svg" alt="" /></Link>
+												<Link href="https://booking.oruma.events/" className="vl-btn10">Buy Tickets Now <img src="/assets/img/icons/arrow2.svg" alt="" /></Link>
 											</div>
 										</div>
 									</div>

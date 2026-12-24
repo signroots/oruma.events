@@ -164,7 +164,7 @@ export default function Header4({ scroll, isMobileMenu, handleMobileMenu, isSear
 												<Link href="/#">Pages <i className="fa-solid fa-angle-down" /></Link>
 												<ul className="dropdown-padding">
 													<li><Link href="/memories">Our Memories</Link></li>
-													<li><Link href="/pricing-plan">Pricing Plan</Link></li>
+													<li><Link href="https://booking.oruma.events/">Pricing Plan</Link></li>
 													<li><Link href="/faq">FAQ,s</Link></li>
 													<li><Link href="/contact">Contact Us</Link></li>
 												</ul>

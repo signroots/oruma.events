@@ -196,7 +196,7 @@ export default function Memories() {
 										<div className="timer-btn-area">
 										<Countdown />
 											<div className="btn-area1">
-												<Link href="/pricing-plan" className="vl-btn1">Buy Ticket</Link>
+												<Link href="https://booking.oruma.events/" className="vl-btn1">Buy Ticket</Link>
 											</div>
 										</div>
 										<ul>
@@ -222,7 +222,7 @@ export default function Memories() {
 										<div className="timer-btn-area">
 										<Countdown />
 											<div className="btn-area1">
-												<Link href="/pricing-plan" className="vl-btn1">Buy Ticket</Link>
+												<Link href="https://booking.oruma.events/" className="vl-btn1">Buy Ticket</Link>
 											</div>
 										</div>
 										<ul>

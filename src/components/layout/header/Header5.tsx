@@ -174,7 +174,7 @@ export default function Header5({ scroll, isMobileMenu, handleMobileMenu, isSear
 												<Link href="/#">Pages <i className="fa-solid fa-angle-down" /></Link>
 												<ul className="dropdown-padding">
 													<li><Link href="/memories">Our Memories</Link></li>
-													<li><Link href="/pricing-plan">Pricing Plan</Link></li>
+													<li><Link href="https://booking.oruma.events/">Pricing Plan</Link></li>
 													<li><Link href="/faq">FAQ,s</Link></li>
 													<li><Link href="/contact">Contact Us</Link></li>
 												</ul>
@@ -186,7 +186,7 @@ export default function Header5({ scroll, isMobileMenu, handleMobileMenu, isSear
 											<a><img src="/assets/img/icons/search1.svg" alt="" /></a>
 										</div>
 										<div className="btn-area1">
-											<Link className="vl-btn5" href="/pricing-plan"><span className="demo">Buy Ticket</span><span className="arrow"><i className="fa-solid fa-arrow-right" /></span>
+											<Link className="vl-btn5" href="https://booking.oruma.events/"><span className="demo">Buy Ticket</span><span className="arrow"><i className="fa-solid fa-arrow-right" /></span>
 											</Link>
 										</div>
 									</div>

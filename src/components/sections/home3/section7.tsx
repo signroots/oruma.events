@@ -105,7 +105,7 @@ export default function Section7() {
 																</div>
 																<div className="space24" />
 																<div className="btn-area1">
-																	<Link href="/pricing-plan" className="vl-btn3"><span className="demo">purchase ticket</span></Link>
+																	<Link href="https://booking.oruma.events/" className="vl-btn3"><span className="demo">purchase ticket</span></Link>
 																</div>
 															</div>
 														</div>
@@ -157,7 +157,7 @@ export default function Section7() {
 																</div>
 																<div className="space24" />
 																<div className="btn-area1">
-																	<Link href="/pricing-plan" className="vl-btn3"><span className="demo">purchase ticket</span></Link>
+																	<Link href="https://booking.oruma.events/" className="vl-btn3"><span className="demo">purchase ticket</span></Link>
 																</div>
 															</div>
 															<div className="space30 d-lg-none d-block" />
@@ -221,7 +221,7 @@ export default function Section7() {
 																</div>
 																<div className="space24" />
 																<div className="btn-area1">
-																	<Link href="/pricing-plan" className="vl-btn3"><span className="demo">purchase ticket</span></Link>
+																	<Link href="https://booking.oruma.events/" className="vl-btn3"><span className="demo">purchase ticket</span></Link>
 																</div>
 															</div>
 														</div>
@@ -282,7 +282,7 @@ export default function Section7() {
 																</div>
 																<div className="space24" />
 																<div className="btn-area1">
-																	<Link href="/pricing-plan" className="vl-btn3"><span className="demo">purchase ticket</span></Link>
+																	<Link href="https://booking.oruma.events/" className="vl-btn3"><span className="demo">purchase ticket</span></Link>
 																</div>
 															</div>
 														</div>
@@ -334,7 +334,7 @@ export default function Section7() {
 																</div>
 																<div className="space24" />
 																<div className="btn-area1">
-																	<Link href="/pricing-plan" className="vl-btn3"><span className="demo">purchase ticket</span></Link>
+																	<Link href="https://booking.oruma.events/" className="vl-btn3"><span className="demo">purchase ticket</span></Link>
 																</div>
 															</div>
 															<div className="space30 d-lg-none d-block" />
@@ -398,7 +398,7 @@ export default function Section7() {
 																</div>
 																<div className="space24" />
 																<div className="btn-area1">
-																	<Link href="/pricing-plan" className="vl-btn3"><span className="demo">purchase ticket</span></Link>
+																	<Link href="https://booking.oruma.events/" className="vl-btn3"><span className="demo">purchase ticket</span></Link>
 																</div>
 															</div>
 														</div>
@@ -459,7 +459,7 @@ export default function Section7() {
 																</div>
 																<div className="space24" />
 																<div className="btn-area1">
-																	<Link href="/pricing-plan" className="vl-btn3"><span className="demo">purchase ticket</span></Link>
+																	<Link href="https://booking.oruma.events/" className="vl-btn3"><span className="demo">purchase ticket</span></Link>
 																</div>
 															</div>
 														</div>
@@ -511,7 +511,7 @@ export default function Section7() {
 																</div>
 																<div className="space24" />
 																<div className="btn-area1">
-																	<Link href="/pricing-plan" className="vl-btn3"><span className="demo">purchase ticket</span></Link>
+																	<Link href="https://booking.oruma.events/" className="vl-btn3"><span className="demo">purchase ticket</span></Link>
 																</div>
 															</div>
 															<div className="space30 d-lg-none d-block" />
@@ -575,7 +575,7 @@ export default function Section7() {
 																</div>
 																<div className="space24" />
 																<div className="btn-area1">
-																	<Link href="/pricing-plan" className="vl-btn3"><span className="demo">purchase ticket</span></Link>
+																	<Link href="https://booking.oruma.events/" className="vl-btn3"><span className="demo">purchase ticket</span></Link>
 																</div>
 															</div>
 														</div>

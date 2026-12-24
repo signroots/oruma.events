@@ -108,7 +108,7 @@ export default function PricingPlan() {
 	const [validUntil, setValidUntil] = useState("")
 	const [loading, setLoading] = useState(false)
 
-	// scroll to #ticket-status when linked as /pricing-plan#ticket-status
+	// scroll to #ticket-status when linked as https://booking.oruma.events/#ticket-status
 	useEffect(() => {
 		if (hash) document.querySelector(hash)?.scrollIntoView({ behavior: "smooth" })
 	}, [hash])

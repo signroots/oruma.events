@@ -93,7 +93,7 @@ export default function Section6() {
 															suffered alteration in some form.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -118,7 +118,7 @@ export default function Section6() {
 															suffered alteration in some form.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -143,7 +143,7 @@ export default function Section6() {
 															suffered alteration in some form.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -169,7 +169,7 @@ export default function Section6() {
 															delegated the highest method.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -194,7 +194,7 @@ export default function Section6() {
 															delegated the highest method.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -218,7 +218,7 @@ export default function Section6() {
 															delegated the highest method.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -250,7 +250,7 @@ export default function Section6() {
 															suffered alteration in some form.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -275,7 +275,7 @@ export default function Section6() {
 															suffered alteration in some form.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -300,7 +300,7 @@ export default function Section6() {
 															suffered alteration in some form.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -326,7 +326,7 @@ export default function Section6() {
 															delegated the highest method.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -351,7 +351,7 @@ export default function Section6() {
 															delegated the highest method.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -375,7 +375,7 @@ export default function Section6() {
 															delegated the highest method.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -407,7 +407,7 @@ export default function Section6() {
 															suffered alteration in some form.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -432,7 +432,7 @@ export default function Section6() {
 															suffered alteration in some form.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -457,7 +457,7 @@ export default function Section6() {
 															suffered alteration in some form.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -483,7 +483,7 @@ export default function Section6() {
 															delegated the highest method.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -508,7 +508,7 @@ export default function Section6() {
 															delegated the highest method.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -532,7 +532,7 @@ export default function Section6() {
 															delegated the highest method.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -564,7 +564,7 @@ export default function Section6() {
 															suffered alteration in some form.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -589,7 +589,7 @@ export default function Section6() {
 															suffered alteration in some form.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -614,7 +614,7 @@ export default function Section6() {
 															suffered alteration in some form.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -640,7 +640,7 @@ export default function Section6() {
 															delegated the highest method.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -665,7 +665,7 @@ export default function Section6() {
 															delegated the highest method.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -689,7 +689,7 @@ export default function Section6() {
 															delegated the highest method.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -721,7 +721,7 @@ export default function Section6() {
 															suffered alteration in some form.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -746,7 +746,7 @@ export default function Section6() {
 															suffered alteration in some form.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -771,7 +771,7 @@ export default function Section6() {
 															suffered alteration in some form.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -797,7 +797,7 @@ export default function Section6() {
 															delegated the highest method.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -822,7 +822,7 @@ export default function Section6() {
 															delegated the highest method.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>
@@ -846,7 +846,7 @@ export default function Section6() {
 															delegated the highest method.</p>
 														<div className="space32" />
 														<div className="btn-area1">
-															<Link href="/pricing-plan" className="vl-btn7">purchase ticket now
+															<Link href="https://booking.oruma.events/" className="vl-btn7">purchase ticket now
 																<span><i className="fa-solid fa-arrow-right" /></span></Link>
 														</div>
 													</div>

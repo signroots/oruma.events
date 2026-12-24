@@ -2,7 +2,7 @@ import Link from "@/components/common/Link"
 
 const quickLinks = [
 	{ label: "Events", href: "/event" },
-	{ label: "Ticket", href: "/pricing-plan" },
+	{ label: "Book Ticket", href: "https://booking.oruma.events/" },
 	{ label: "About Us & Company Profile", href: "/about" },
 	{ label: "Contact Us", href: "/contact" },
 ]
