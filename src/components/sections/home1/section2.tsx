@@ -28,13 +28,13 @@ export default function Section2() {
 						<div className="col-lg-6">
 							<div className="oruma-photos">
 								<div className="main">
-									<img src="/assets/img/all-images/about/about-img1.jpg" alt="Conference hall at an Oruma event" />
+									<img src="/assets/img/all-images/about/about-img1.webp" alt="Conference hall at an Oruma event" />
 								</div>
 								<div className="sm">
-									<img src="/assets/img/all-images/about/about-img2.jpg" alt="" />
+									<img src="/assets/img/all-images/about/about-img2.webp" alt="" />
 								</div>
 								<div className="sm">
-									<img src="/assets/img/all-images/about/about-img3.jpg" alt="" />
+									<img src="/assets/img/all-images/about/about-img3.webp" alt="" />
 								</div>
 								<Link href="https://booking.oruma.events/" className="oruma-badge">Join an event</Link>
 							</div>

@@ -129,13 +129,13 @@ export default function About() {
 			<div className="col-lg-6">
 				<div className="oruma-photos">
 					<div className="main reveal image-anime">
-						<img src="/assets/img/all-images/about/about.jpg" alt="Conference hall at an Oruma event" />
+						<img src="/assets/img/all-images/about/about.webp" alt="Conference hall at an Oruma event" />
 					</div>
 					<div className="sm reveal image-anime">
-						<img src="/assets/img/all-images/about/about1.jpg" alt="" />
+						<img src="/assets/img/all-images/about/about1.webp" alt="" />
 					</div>
 					<div className="sm reveal image-anime">
-						<img src="/assets/img/all-images/about/about2.jpg" alt="" />
+						<img src="/assets/img/all-images/about/about2.webp" alt="" />
 					</div>
 					<Link href="https://booking.oruma.events/" className="oruma-badge">Join an event</Link>
 				</div>
