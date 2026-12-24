@@ -31,6 +31,7 @@ import FamilyMentalWellbeing from "@/pages/family-and-mental-wellbeing";
 import ArtOfParenting from "@/pages/art-of-parenting";
 import RefundPolicy from "@/pages/RefundPolicy";
 import PrivacyNotice from "@/pages/PrivacyNotice";
+import Sponsors from "@/pages/sponsors";
 
 export const router = createBrowserRouter([
     { path: "/", element: <Home /> },
@@ -64,5 +65,6 @@ export const router = createBrowserRouter([
         { path: "/event/art-of-parenting", element: <ArtOfParenting /> },
         { path: "/refund-policy", element: <RefundPolicy /> },
         { path: "/privacy-notice", element: <PrivacyNotice /> },
+        { path: "/sponsors", element: <Sponsors /> },
     { path: "*", element: <NotFound /> },
 ]);

@@ -106,6 +106,9 @@ export default function Header1({ scroll, isMobileMenu, handleMobileMenu, isSear
 												<Link href="/gallery">Gallery</Link>
 											</li>
 											<li>
+												<Link href="/sponsors">Sponsors</Link>
+											</li>
+											<li>
 												<Link href="/contact">Contact Us</Link>
 											</li>
 										</ul>

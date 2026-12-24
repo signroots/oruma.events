@@ -13,9 +13,9 @@ const menuItems = [
 	{ label: "Home", href: "/" },
 	{ label: "About Oruma", href: "/about" },
 	{ label: "Events", href: "/event", submenu: true },
-	
 	{ label: "Booking", href: "/booking" },
 	{ label: "Gallery", href: "/gallery" },
+	{ label: "Sponsors", href: "/sponsors" },
 	{ label: "Contact Us", href: "/contact" },
 ]
 
