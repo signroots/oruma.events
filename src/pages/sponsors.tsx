@@ -8,10 +8,10 @@ type Ad = { file: string; name: string; width: number; height: number }
 // Add new sponsors here. Use the image's real pixel size.
 // Wide strips (width at least 2.5x height) automatically get a full row.
 const ads: Ad[] = [
-	{ file: "ADVERT_STRIP.jpeg", name: "Shifa Al Jazeera Medical Group", width: 4167, height: 833 },
-	{ file: "adv-for-oruma-member.jpg", name: "Shifa Al Jazeera Medical Group", width: 473, height: 296 },
-	{ file: "Send_money_around_the_world.jpg", name: "Al Ansari Exchange", width: 1000, height: 1250 },
-	{ file: "MALABAR_GOLD.jpg", name: "Malabar Gold & Diamonds", width: 1378, height: 1892 },
+	{ file: "ADVERT_STRIP.webp", name: "Shifa Al Jazeera Medical Group", width: 4167, height: 833 },
+	{ file: "adv-for-oruma-member.webp", name: "Shifa Al Jazeera Medical Group", width: 473, height: 296 },
+	{ file: "Send_money_around_the_world.webp", name: "Al Ansari Exchange", width: 1000, height: 1250 },
+	{ file: "MALABAR_GOLD.webp", name: "Malabar Gold & Diamonds", width: 1378, height: 1892 },
 ]
 
 const BASE = "/assets/img/sponsors/"
