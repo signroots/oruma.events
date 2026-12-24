@@ -9,6 +9,7 @@ import Section6 from '@/components/sections/home1/section6'
 import Section7 from '@/components/sections/home1/section7'
 import Section8 from '@/components/sections/home1/section8'
 import Section9 from '@/components/sections/home1/section9'
+import SponsorLogos from '@/components/sections/home1/SponsorLogos'
 export default function Home() {
 
 	return (
@@ -18,11 +19,9 @@ export default function Home() {
 				<Section1 />
 				<Section2 />
 				<Section3 />
-				
-				
-				
 				<Section6 />
 				<Section8 />
+				<SponsorLogos />
 				
 			</Layout>
 			
