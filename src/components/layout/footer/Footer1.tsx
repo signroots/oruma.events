@@ -9,7 +9,7 @@ const quickLinks = [
 
 const legalLinks = [
 	{ label: "Privacy Notice", href: "/privacy-notice" },
-	{ label: "Ticket Terms", href: "/booking" },
+	{ label: "Ticket Terms", href: "https://booking.oruma.events/" },
 	{ label: "Event Change / Cancellation Policy", href: "/refund-policy" },
 	{ label: "Subscription & Refund Policy", href: "/refund-policy" },
 ]

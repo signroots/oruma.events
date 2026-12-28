@@ -100,7 +100,7 @@ export default function Header1({ scroll, isMobileMenu, handleMobileMenu, isSear
 											</li>
 											
 											<li>
-												<Link href="/booking">Booking</Link>
+												<Link href="https://booking.oruma.events/">Booking</Link>
 											</li>
 											<li>
 												<Link href="/gallery">Gallery</Link>

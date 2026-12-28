@@ -61,7 +61,7 @@ export default function Popup() {
 						</ul>
 					</div>
 					<div className="space50" />
-					<Link className="vl-btn2" href="/booking">
+					<Link className="vl-btn2" href="https://booking.oruma.events/">
 						<span className="demo">Buy Ticket</span>
 						<span className="arrow">
 							<i className="fa-solid fa-arrow-right" />
