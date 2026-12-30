@@ -1,26 +1,30 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { CSSProperties, useEffect, useState } from 'react'
 import Layout from "@/components/layout/Layout"
 
-type Ad = { file: string; name: string; width: number; height: number }
+type Ad = { file: string; name: string; width: number; height: number; full?: boolean }
 
 // Add new sponsors here. Use the image's real pixel size.
-// Wide strips (width at least 2.5x height) automatically get a full row.
+// `full: true` gives an ad its own row. The others are shown two per row.
 const ads: Ad[] = [
-	//{ file: "ADVERT_STRIP.webp", name: "Shifa Al Jazeera Medical Group", width: 4167, height: 833 },
-	{ file: "adv-for-oruma-member.webp", name: "Shifa Al Jazeera Medical Group", width: 1087, height: 678 },
+
+	{ file: "adv-for-oruma-member.webp", name: "Shifa Al Jazeera Medical Group", width: 1087, height: 600, full: true },
 	{ file: "Send_money_around_the_world.webp", name: "Al Ansari Exchange", width: 1000, height: 1250 },
 	{ file: "MALABAR_GOLD.webp", name: "Malabar Gold & Diamonds", width: 1378, height: 1892 },
 ]
 
 const BASE = "/assets/img/sponsors/"
-const isStrip = (ad: Ad) => ad.width / ad.height >= 2.5
+const fullAds = ads.filter((ad) => ad.full)
+const otherAds = ads.filter((ad) => !ad.full)
+const pairs = Array.from({ length: Math.ceil(otherAds.length / 2) }, (_, i) => otherAds.slice(i * 2, i * 2 + 2))
+
+// Column widths follow each image's aspect ratio, so both end up the same height
+const columns = (row: Ad[]) => row.map((ad) => `${(ad.width / ad.height) * 100}fr`).join(' ')
 
 const styles = `
-.sponsor-strips { display: grid; gap: 30px; margin-bottom: 30px; }
-.sponsor-columns { column-count: 2; column-gap: 30px; }
-.sponsor-columns .sponsor-ad { break-inside: avoid; margin-bottom: 30px; }
+.sponsor-list { display: grid; gap: 30px; }
+.sponsor-row { display: grid; grid-template-columns: var(--cols); gap: 30px; }
 .sponsor-ad {
 	display: block;
 	width: 100%;
@@ -54,10 +58,8 @@ const styles = `
 	color: #000;
 }
 @media (max-width: 767px) {
-	.sponsor-columns { column-count: 1; }
-	.sponsor-strips, .sponsor-columns { gap: 16px; }
-	.sponsor-strips { margin-bottom: 16px; }
-	.sponsor-columns .sponsor-ad { margin-bottom: 16px; }
+	.sponsor-list, .sponsor-row { gap: 16px; }
+	.sponsor-row { grid-template-columns: 1fr; }
 }
 `
 
@@ -110,8 +112,14 @@ export default function Sponsors() {
 						<div className="container">
 							<div className="row">
 								<div className="col-lg-10 m-auto">
-									<div className="sponsor-strips">{ads.filter(isStrip).map(renderAd)}</div>
-									<div className="sponsor-columns">{ads.filter((ad) => !isStrip(ad)).map(renderAd)}</div>
+									<div className="sponsor-list">
+										{fullAds.map(renderAd)}
+										{pairs.map((row) => (
+											<div className="sponsor-row" key={row[0].file} style={{ '--cols': columns(row) } as CSSProperties}>
+												{row.map(renderAd)}
+											</div>
+										))}
+									</div>
 								</div>
 							</div>
 						</div>
