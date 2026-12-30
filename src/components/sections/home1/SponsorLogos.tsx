@@ -47,9 +47,9 @@ export default function SponsorLogos() {
 				<div className="row">
 					<div className="col-lg-6 m-auto">
 						<div className="text-center heading2 space-margin60">
-							<h5>Our Sponsors</h5>
+							<h5>Our Partners</h5>
 							<div className="space16" />
-							<h2>Proudly Supported By</h2>
+							<h2>Proudly partnered with</h2>
 						</div>
 					</div>
 				</div>
@@ -65,7 +65,7 @@ export default function SponsorLogos() {
 				</Swiper>
 
 				<div className="text-center" style={{ marginTop: 30 }}>
-					<Link href="/sponsors" className="vl-btn1">View All Sponsors</Link>
+					<Link href="/sponsors" className="vl-btn1">VIEW PARTNER DIRECTORY</Link>
 				</div>
 			</div>
 		</div>
