@@ -27488,3 +27488,7 @@ html {
 @media (min-width: 2500px) {
 	.hero1-section-area .hero1-header p.hero1-desc { line-height: 1.2 !important; }
 }
+img[src*="calender1.svg"],
+img[src*="clock1.svg"] {
+    filter: brightness(0) saturate(100%) invert(76%) sepia(98%) saturate(1120%) hue-rotate(359deg) brightness(102%) contrast(105%);
+}
