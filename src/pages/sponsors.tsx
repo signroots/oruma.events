@@ -29,7 +29,7 @@ const styles = `
 	display: block;
 	width: 100%;
 	padding: 0;
-	border: 1px solid rgba(0, 0, 0, 0.1);
+	border: 1px solid rgba(0, 0, 0, 0.3);
 	border-radius: 8px;
 	overflow: hidden;
 	background: #fff;
