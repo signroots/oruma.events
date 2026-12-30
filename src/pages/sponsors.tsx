@@ -9,7 +9,7 @@ type Ad = { file: string; name: string; width: number; height: number; full?: bo
 // `full: true` gives an ad its own row. The others are shown two per row.
 const ads: Ad[] = [
 
-	{ file: "adv-for-oruma-member.webp", name: "Shifa Al Jazeera Medical Group", width: 1087, height: 600, full: true },
+	{ file: "adv-for-oruma-member.jpg", name: "Shifa Al Jazeera Medical Group", width: 1087, height: 600, full: true },
 	{ file: "Send_money_around_the_world.webp", name: "Al Ansari Exchange", width: 1000, height: 1250 },
 	{ file: "MALABAR_GOLD.webp", name: "Malabar Gold & Diamonds", width: 1378, height: 1892 },
 ]
