@@ -6,10 +6,12 @@ const BASE = "/assets/img/sponsors/sponser-logo/"
 
 // Add new sponsors here. "scale" enlarges logos that have wide empty margins.
 const logos = [
-	{ file: "malabar-logo.jpg", name: "Malabar Gold & Diamonds", scale: 1 },
-	{ file: "ALA_social.png", name: "Al Ansari Exchange", scale: 1.45 },
+	
+	{ file: "shifa.png", name: "Shifa Al Jazeera ", scale: 1 },
 	{ file: "al-nahil.png", name: "Al Nahil International Clinic", scale: 1 },
+	{ file: "ALA_social.png", name: "Al Ansari Exchange", scale: 1.45 },
 	{ file: "thakkara.webp", name: "thakkara", scale: 1 },
+	{ file: "malabar-logo.jpg", name: "Malabar Gold & Diamonds", scale: 1 },
 ]
 
 // The loop needs at least 6 slides, so a short list is repeated
